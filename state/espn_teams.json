@@ -1,0 +1,65 @@
+{
+ "football/nfl/Minnesota Vikings": {
+  "id": "16",
+  "color": "4f2683",
+  "alt": "ffc62f",
+  "abbr": "MIN",
+  "name": "Minnesota Vikings"
+ },
+ "baseball/mlb/Minnesota Twins": {
+  "id": "9",
+  "color": "031f40",
+  "alt": "e20e32",
+  "abbr": "MIN",
+  "name": "Minnesota Twins"
+ },
+ "basketball/nba/Minnesota Timberwolves": {
+  "id": "16",
+  "color": "266092",
+  "alt": "79bc43",
+  "abbr": "MIN",
+  "name": "Minnesota Timberwolves"
+ },
+ "basketball/wnba/Minnesota Lynx": {
+  "id": "8",
+  "color": "266092",
+  "alt": "79bc43",
+  "abbr": "MIN",
+  "name": "Minnesota Lynx"
+ },
+ "hockey/nhl/Minnesota Wild": {
+  "id": "30",
+  "color": "124734",
+  "alt": "ae122a",
+  "abbr": "MIN",
+  "name": "Minnesota Wild"
+ },
+ "soccer/usa.1/Minnesota United FC": {
+  "id": "17362",
+  "color": "000000",
+  "alt": "9bcde4",
+  "abbr": "MIN",
+  "name": "Minnesota United FC"
+ },
+ "football/college-football/Minnesota Golden Gophers": {
+  "id": "135",
+  "color": "5e0a2f",
+  "alt": "fab41c",
+  "abbr": "MINN",
+  "name": "Minnesota Golden Gophers"
+ },
+ "hockey/mens-college-hockey/Minnesota Golden Gophers": {
+  "id": "135",
+  "color": null,
+  "alt": null,
+  "abbr": "MINN",
+  "name": "Minnesota Golden Gophers"
+ },
+ "hockey/womens-college-hockey/Minnesota Golden Gophers": {
+  "id": "135",
+  "color": null,
+  "alt": null,
+  "abbr": "MINN",
+  "name": "Minnesota Golden Gophers"
+ }
+}
