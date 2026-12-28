@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a1714">
+<title>Lakewood Daily</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#07110f;--night:#0c1c18;--dusk:#13302a;--card:rgba(255,255,255,.045);--line:rgba(243,234,211,.14);
+--moon:#f3ead3;--gold:#d9b26f;--sage:#8fb89a;--ice:#7fb0d9;--rose:#e08e79;--muted:#a7b8b0;
+--serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;--sans:"Nunito Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{background:var(--ink)}
+body{margin:0;color:var(--moon);font:16px/1.55 var(--sans);background:linear-gradient(180deg,#07110f 0%,#0c1c18 38%,#12302a 100%) fixed;min-height:100vh;padding-bottom:env(safe-area-inset-bottom)}
+.wrap{max-width:520px;margin:0 auto;padding:0 0 40px}
+h1,h2,h3{font-family:var(--serif);font-weight:600;margin:0}
+a{color:var(--gold)}
+/* hero */
+.hero{position:relative;height:340px;overflow:hidden;border-radius:0 0 28px 28px}
+.hero svg#scene{position:absolute;inset:0;width:100%;height:100%}
+.hero .txt{position:absolute;left:20px;top:calc(env(safe-area-inset-top) + 22px);max-width:260px}
+.hero .hi{font:italic 500 17px var(--serif);color:var(--gold);letter-spacing:.02em}
+.hero h1{font-size:34px;line-height:1.05;margin:4px 0 6px}
+.hero .date{font-size:13px;color:var(--muted);letter-spacing:.04em}
+.hero .now{position:absolute;left:20px;right:20px;bottom:18px}
+.hero .now .big{font:600 44px/1 var(--serif)}
+.hero .now .cond{font:600 20px var(--serif);margin-left:8px}
+.hero .now .meta{font-size:13.5px;color:var(--muted);margin-top:4px}
+.hero .now .meta b{color:var(--moon);font-weight:600}
+.banner{margin:14px 16px 0;padding:11px 14px;border-radius:16px;font-size:14px;background:linear-gradient(135deg,rgba(217,178,111,.18),rgba(224,142,121,.14));border:1px solid rgba(217,178,111,.35)}
+.banner b{font-family:var(--serif);font-size:17px;color:var(--gold);font-weight:600}
+/* cards */
+section.card{margin:16px 16px 0;padding:18px 16px 16px;border-radius:22px;background:var(--card);border:1px solid var(--line);backdrop-filter:blur(6px)}
+.kicker{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:10px}
+.card h2{font-size:24px;margin-bottom:4px}
+.sub{color:var(--muted);font-size:14px}
+hr{border:0;border-top:1px solid var(--line);margin:14px 0}
+.stale{opacity:.65}
+/* strips */
+.hours{display:flex;gap:6px;overflow-x:auto;padding:12px 0 4px;margin:0 -4px;scrollbar-width:none}.hours::-webkit-scrollbar{display:none}
+.hr{min-width:50px;text-align:center;font-size:12px;color:var(--muted)}
+.hr b{display:block;color:var(--moon);font-size:14px}.hr .e{font-size:18px}
+.drow{display:grid;grid-template-columns:78px 28px 1fr auto;gap:8px;align-items:center;padding:9px 0;border-top:1px solid var(--line);font-size:14px}
+.drow:first-of-type{border-top:0}.drow .d{color:var(--muted)}.drow .hl b{color:var(--moon)}.drow .hl span{color:var(--muted)}
+.drow .w{color:var(--muted);font-size:12.5px;text-align:right}
+/* tabs */
+.seg{display:flex;flex-wrap:wrap;gap:4px;background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:22px;padding:3px;margin:10px 0 10px}
+.seg button{flex:1 1 auto;border:0;background:transparent;color:var(--muted);font:700 12.5px var(--sans);padding:8px 10px;border-radius:999px;letter-spacing:.03em;cursor:pointer}
+.seg button.on{background:rgba(217,178,111,.18);color:var(--gold)}
+.seg button i{font-style:normal;opacity:.65;font-weight:600}
+/* generic rows */
+.kv{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid var(--line);font-size:14px}
+.kv:first-of-type{border-top:0}.kv span{color:var(--muted)}.kv b{font-weight:700;text-align:right}
+.tip{font:italic 500 18px/1.35 var(--serif);color:var(--moon);margin:12px 0 0}
+.note{font-size:12.5px;color:var(--muted);margin-top:10px}
+.warnbox{margin:12px 0;padding:11px 14px;border-radius:16px;font-size:14px;background:rgba(224,142,121,.14);border:1px solid rgba(224,142,121,.45)}
+.warnbox b{font-family:var(--serif);font-size:17px;color:var(--rose);font-weight:600}
+.soft{margin-top:14px;padding:11px 14px;border-radius:16px;font-size:13px;color:var(--muted);background:rgba(255,255,255,.04);border:1px solid var(--line)}
+.soft b{color:var(--moon)}
+/* fishing */
+.fdays{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin:12px 0 4px}
+.fd{text-align:center;font-size:11px;color:var(--muted)}
+.fd .lab{font:600 14px var(--serif);margin:4px 0 5px}
+.fd .bar{height:4px;border-radius:4px;background:rgba(243,234,211,.15);overflow:hidden}.fd .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--rose))}
+.fd.today{color:var(--gold);font-weight:700}
+.Great{color:var(--sage)}.Good{color:#b5d3a3}.Fair{color:var(--gold)}.Slow{color:var(--rose)}
+.lake{padding:12px 0;border-top:1px solid var(--line)}.lake:first-of-type{border-top:0}
+.lake .h{font:600 19px var(--serif)}.lake .h span{font:400 12.5px var(--sans);color:var(--muted);margin-left:6px}
+.lake p{margin:3px 0 0;font-size:13.5px;color:var(--muted)}.lake p b{color:var(--moon);font-weight:600}
+/* wildlife */
+.sp{display:grid;gap:0}
+.spr{display:flex;gap:12px;align-items:center;padding:9px 0;border-top:1px solid var(--line)}.spr:first-child{border-top:0}
+.spr .ph{flex:0 0 46px;width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.07) center/cover;display:grid;place-items:center;font-size:20px}
+.spr b{display:block;font:600 18px/1.15 var(--serif)}.spr i{display:block;font-size:12px;color:var(--muted)}
+.spr .m{font-size:12.5px;color:var(--muted)}
+.chip{display:inline-block;font-size:10.5px;letter-spacing:.06em;padding:1px 8px;border-radius:999px;border:1px solid var(--line);color:var(--muted);margin:3px 4px 0 0}
+.chip.nb{border-color:rgba(224,142,121,.6);color:var(--rose)}
+.search{width:100%;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.05);color:var(--moon);font:inherit;font-size:14px;margin-bottom:6px}
+.search::placeholder{color:var(--muted)}
+/* sports */
+.team{padding:11px 0;border-top:1px solid var(--line)}.team:first-child{border-top:0}
+.team .n{font:600 19px var(--serif)}.team .g{display:flex;justify-content:space-between;gap:10px;font-size:13.5px;color:var(--muted);margin-top:2px}
+.team .g b{color:var(--moon);font-weight:600}.W{color:var(--sage)!important;font-weight:700}.L{color:var(--rose)!important;font-weight:700}
+/* song */
+.song{display:flex;gap:14px;align-items:center}.vinyl{flex:0 0 64px;width:64px;height:64px}
+.song .t{font:600 22px/1.1 var(--serif)}.song .m{font-size:13px;color:var(--muted)}
+.song .v{font:italic 500 16px var(--serif);margin-top:8px;color:var(--moon)}
+a.btn{display:inline-block;margin-top:12px;padding:8px 14px;border-radius:999px;border:1px solid rgba(217,178,111,.5);color:var(--gold);text-decoration:none;font-size:13px;font-weight:700;letter-spacing:.04em}
+.player{display:flex;align-items:center;gap:12px;margin-top:14px;padding:10px 12px;border-radius:16px;background:rgba(255,255,255,.05);border:1px solid var(--line)}
+.player[hidden]{display:none}
+.pp{flex:0 0 46px;width:46px;height:46px;border-radius:50%;border:1.5px solid var(--gold);background:rgba(217,178,111,.14);color:var(--gold);display:grid;place-items:center;padding:0;cursor:pointer}
+.pp:disabled{opacity:.45}.pp svg,.nx svg{width:20px;height:20px;fill:currentColor}
+.nx{flex:0 0 34px;width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--muted);display:grid;place-items:center;padding:0;cursor:pointer}.nx[hidden]{display:none}
+.pinfo{flex:1;min-width:0}.pt{font-size:13px;color:var(--moon);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pbar{height:4px;border-radius:4px;background:rgba(243,234,211,.15);margin:7px 0 5px;overflow:hidden}.pbar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--rose))}
+.ps{font-size:11.5px;color:var(--muted);display:flex;justify-content:space-between}
+/* season */
+ul.plain{margin:6px 0 0;padding-left:18px;color:var(--moon);font-size:14.5px}ul.plain li{margin:4px 0}
+.foot{margin:26px 24px 0;text-align:center;font-size:12px;color:var(--muted)}
+@keyframes tw{0%,100%{opacity:.25}50%{opacity:1}}.star.tw{animation:tw 3.5s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.star.tw{animation:none}}
+</style></head><body>
+<div class="wrap">
+<header class="hero" id="hero">
+ <svg id="scene" viewBox="0 0 390 340" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Moonlit pines">
+  <defs>
+   <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#07110f"/><stop offset=".6" stop-color="#10302b"/><stop offset="1" stop-color="#1b4a3f"/></linearGradient>
+   <radialGradient id="glow"><stop offset="0" stop-color="#f3ead3" stop-opacity=".45"/><stop offset=".4" stop-color="#cfe8d8" stop-opacity=".12"/><stop offset="1" stop-color="#9dd6c0" stop-opacity="0"/></radialGradient>
+   <pattern id="pine1" width="34" height="90" patternUnits="userSpaceOnUse" x="0" y="250"><path d="M17 4l14 30h-7l12 24h-9l14 28H-3l14-28H2l12-24H7z" fill="#0b1f1a"/></pattern>
+   <pattern id="pine2" width="26" height="70" patternUnits="userSpaceOnUse" x="9" y="272"><path d="M13 3l11 24h-6l9 19h-7l11 21H-4l11-21H0l9-19H2z" fill="#06110e"/></pattern>
+  </defs>
+  <rect width="390" height="340" fill="url(#sky)"/>
+  <circle cx="290" cy="82" r="90" fill="url(#glow)"/><circle cx="290" cy="82" r="23" fill="#f3ead3"/><circle cx="283" cy="76" r="23" fill="#f3ead3" opacity="0"/>
+  <g id="stars"></g>
+  <rect y="250" width="390" height="90" fill="url(#pine1)"/><rect y="272" width="390" height="68" fill="url(#pine2)"/><rect y="318" width="390" height="22" fill="#06110e"/>
+ </svg>
+ <div class="txt"><div class="hi" id="greet"></div><h1 id="who">Lakewood</h1><div class="date" id="today"></div></div>
+ <div class="now" id="heroNow"></div>
+</header>
+<div id="app"></div>
+<div class="foot" id="foot"></div>
+</div>
+<script>
+/* ---------- helpers ---------- */
+const $=id=>document.getElementById(id);
+function xmur3(str){var h=1779033703^str.length;for(var i=0;i<str.length;i++){h=Math.imul(h^str.charCodeAt(i),3432918353);h=h<<13|h>>>19}return function(){h=Math.imul(h^h>>>16,2246822507);h=Math.imul(h^h>>>13,3266489909);return(h^=h>>>16)>>>0}}
+function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;var t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function seedRand(s){return mulberry32(xmur3(s)())}
+const WX={0:['Clear','☀️'],1:['Mostly clear','🌤️'],2:['Partly cloudy','⛅'],3:['Overcast','☁️'],45:['Fog','🌫️'],48:['Freezing fog','🌫️'],51:['Light drizzle','🌦️'],53:['Drizzle','🌦️'],55:['Heavy drizzle','🌧️'],56:['Freezing drizzle','🌧️'],57:['Freezing drizzle','🌧️'],61:['Light rain','🌦️'],63:['Rain','🌧️'],65:['Heavy rain','🌧️'],66:['Freezing rain','🌧️'],67:['Freezing rain','🌧️'],71:['Light snow','🌨️'],73:['Snow','❄️'],75:['Heavy snow','❄️'],77:['Snow grains','❄️'],80:['Showers','🌦️'],81:['Showers','🌧️'],82:['Heavy showers','🌧️'],85:['Snow showers','🌨️'],86:['Heavy snow showers','🌨️'],95:['Thunderstorm','⛈️'],96:['Thunderstorm, hail','⛈️'],99:['Thunderstorm, hail','⛈️']};
+const wx=c=>WX[c]||['—','🌡️'];
+const dirs=['N','NNE','NE','ENE','E','ESE','SE','SSE','S','SSW','SW','WSW','W','WNW','NW','NNW'];
+const compass=d=>dirs[Math.round(d/22.5)%16];
+let DATA;
+const T=(iso,o)=>new Date(iso).toLocaleString('en-US',Object.assign({timeZone:DATA.place.tz},o));
+const t12=s=>{if(!s)return'—';let[h,m]=s.split(':').map(Number);return(h%12||12)+':'+String(m).padStart(2,'0')+(h<12?' am':' pm')};
+const dur=s=>Math.floor(s/3600)+'h '+String(Math.round(s%3600/60)).padStart(2,'0')+'m';
+const dayName=(d,i)=>i===0?'Today':i===1?'Tomorrow':new Date(d+'T12:00:00').toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'});
+const dow=(d,i)=>i===0?'Today':new Date(d+'T12:00:00').toLocaleDateString('en-US',{weekday:'short'});
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function moonSvg(m,size){const f=m.frac,r=32,cx=35,cy=35;const k=Math.cos(2*Math.PI*f);const rx=Math.abs(k)*r;const sw=m.waxing?1:0;const gib=k<0;
+ const d=`M${cx} ${cy-r} A${r} ${r} 0 0 ${sw} ${cx} ${cy+r} A${rx} ${r} 0 0 ${(gib?sw:1-sw)} ${cx} ${cy-r}`;
+ return `<svg width="${size}" height="${size}" viewBox="0 0 70 70"><circle cx="35" cy="35" r="32" fill="#1c2a2e"/><path d="${d}" fill="#f3ead3"/><circle cx="35" cy="35" r="32" fill="none" stroke="rgba(243,234,211,.25)"/></svg>`}
+
+/* ---------- cards ---------- */
+function weatherCard(){const w=DATA.weather;if(!w)return'';
+ const hrs=w.next_hours.filter((_,i)=>i%2===0).map(h=>`<div class="hr"><div>${new Date(h.time).toLocaleTimeString('en-US',{hour:'numeric'})}</div><div class="e">${wx(h.code)[1]}</div><b>${h.temp}°</b><div>${h.pop??0}%</div></div>`).join('');
+ const days=w.days.map((d,i)=>`<div class="drow"><div class="d">${dow(d.date,i)}</div><div>${wx(d.code)[1]}</div><div class="hl"><b>${d.hi}°</b> <span>${d.lo}°</span></div><div class="w">${d.wind} mph${d.snow>0?' · '+d.snow.toFixed(1)+'″ snow':d.precip>0?' · '+d.precip.toFixed(2)+'″':''}</div></div>`).join('');
+ const n=w.now;
+ return `<section class="card ${w.stale?'stale':''}"><div class="kicker">The weather</div><h2>${wx(n.code)[0]}, ${n.temp}°</h2><div class="sub">Feels ${n.feels}° · ${compass(n.wind_dir)} wind ${n.wind} mph, gusts ${n.gust} · ${n.humidity}% humidity · ${n.pressure_inhg} inHg, ${n.pressure_trend}</div><div class="hours">${hrs}</div><hr><div class="kicker" style="margin-bottom:2px">Next 7 days</div>${days}</section>`}
+function skyCard(){const s=DATA.sun,m=DATA.moon;if(!s&&!m)return'';
+ const t=s&&s.today;const f=iso=>T(iso,{month:'short',day:'numeric'});const rs=x=>x?T(x,{hour:'numeric',minute:'2-digit'}):'—';
+ let h=`<section class="card"><div class="kicker">Sun &amp; moon</div>`;
+ if(m)h+=`<div style="display:flex;gap:14px;align-items:center">${moonSvg(m,64)}<div><h2>${m.phase}</h2><div class="sub">${m.illumination}% lit · day ${m.age_days} of the cycle</div></div></div>`;
+ h+='<hr>';
+ if(t)h+=`<div class="kv"><span>Sunrise</span><b>${t12(t.sunrise)}</b></div><div class="kv"><span>Sunset</span><b>${t12(t.sunset)}</b></div><div class="kv"><span>Daylight</span><b>${dur(t.daylight_s)}${s.delta_s!=null?` <span style="font-weight:400">(${s.delta_s>=0?'+':'−'}${Math.abs(s.delta_s)} sec)</span>`:''}</b></div>`;
+ if(m)h+=`<div class="kv"><span>Moonrise · Moonset</span><b>${rs(m.rise)} · ${rs(m.set)}</b></div><div class="kv"><span>Next full moon</span><b>${f(m.next_full)}</b></div><div class="kv"><span>Next new moon</span><b>${f(m.next_new)}</b></div>`;
+ return h+'</section>'}
+function seasonCard(){const s=DATA.season;if(!s)return'';const L=s.links||{};let spring='';
+ if(s.agdd!=null){const ly=s.agdd_last_year,diff=ly!=null?s.agdd-ly:null;
+  spring=`<div class="kv"><span>Warmth so far this year</span><b>${s.agdd}</b></div>${ly!=null?`<div class="kv"><span>Same date last year</span><b>${ly} <span style="font-weight:400">(${diff>=0?'+':'−'}${Math.abs(diff)}, ${diff>=0?'ahead':'behind'})</span></b></div>`:''}<div class="note">Growing degree days, base 32°F, through ${s.as_of}. More warmth means plants wake up sooner. For actual leaf-out and bloom dates see the <a href="${L.spring_map}" target="_blank" rel="noopener">USA-NPN spring map</a>.</div><hr>`}
+ else spring=`<div class="sub">The spring tracker wakes up in February. Until then the plants are asleep.</div><hr>`;
+ const fall=(s.month===9||s.month===10)?`<div class="kv"><span>Fall color</span><b><a href="${L.fall_color}" target="_blank" rel="noopener">Travel Wisconsin report</a></b></div><hr>`:'';
+ const li=a=>(a||[]).map(x=>`<li>${esc(x)}</li>`).join('');
+ return `<section class="card ${s.stale?'stale':''}"><div class="kicker">This time of year</div><h2>Season watch</h2>${spring}${fall}<div class="kicker" style="margin-bottom:0">Look for</div><ul class="plain">${li(s.watch)}</ul><div class="kicker" style="margin:14px 0 0">Birds</div><ul class="plain">${li(s.birds)}</ul><div class="note">General northern Wisconsin timing. Years vary by a few weeks.</div></section>`}
+let WG=0,WQ='';
+function ago(d){const n=Math.round((new Date(DATA.today+'T12:00:00')-new Date(d+'T12:00:00'))/864e5);return n<=0?'today':n===1?'yesterday':n+' days ago'}
+function wildCard(){const w=DATA.wildlife;if(!w)return'';
+ const tabs=w.groups.map((g,i)=>`<button class="${i===WG?'on':''}" data-w="${i}">${g.emoji} ${esc(g.label)} <i>${g.species.length}</i></button>`).join('');
+ const g=w.groups[WG],q=WQ.toLowerCase();const list=g.species.filter(s=>!q||(s.common+' '+s.sci).toLowerCase().includes(q));
+ let body;
+ if(g.error)body='<div class="sub">Could not load this group. It will retry on the next update.</div>';
+ else if(!g.species.length)body=`<div class="sub">Nothing logged within ${w.radius_miles} miles in the last ${g.window_days} days. Few people post up here, so this fills in during the warmer months.</div>`;
+ else body=`<div class="sp">${list.map(s=>`<div class="spr"><div class="ph" style="${s.photo?`background-image:url('${esc(s.photo)}')`:''}">${s.photo?'':g.emoji}</div><div><b>${esc(s.common)}</b><i>${esc(s.sci||'')}</i><div class="m">${ago(s.last)}${s.place?' · '+esc(s.place):''} · ${s.n} report${s.n===1?'':'s'}${s.max>1?', up to '+s.max+' at once':''}</div>${s.notable?'<span class="chip nb">eBird notable</span>':''}${s.src.map(x=>`<span class="chip">${x}</span>`).join('')}${s.unconfirmed?'<span class="chip">needs ID</span>':''}</div></div>`).join('')}</div>`;
+ const note=g.ebird_missing?'<div class="note" style="margin:0 0 8px">Birds are from iNaturalist only. Add the eBird key (see README) to include eBird.</div>':g.ebird_error?'<div class="note" style="margin:0 0 8px">eBird could not be reached on the last update.</div>':'';
+ return `<section class="card ${w.stale?'stale':''}" id="wild"><div class="kicker">Seen nearby</div><h2>What people have spotted</h2><div class="sub">Within ${w.radius_miles} miles of ${esc(DATA.place.short)}, last ${g.window_days} days, newest first.</div><div class="seg">${tabs}</div>${note}<input class="search" id="wq" placeholder="Search ${esc(g.label.toLowerCase())}" value="${esc(WQ)}">${body}</section>`}
+function fishCard(){const f=DATA.fishing;if(!f)return'';
+ const ice=f.ice==='no'?'':`<div class="warnbox"><b>Ice warning.</b> Lakes are ${f.ice==='likely'?'likely':'possibly'} frozen or freezing. Nobody can tell you the ice is safe from a forecast. Check thickness yourself every time.</div>`;
+ const top=f.days[0];
+ const days=f.days.map((d,i)=>`<div class="fd ${i===0?'today':''}">${dow(d.date,i)}<div class="lab ${d.label}">${d.label}</div><div class="bar"><i style="width:${d.score}%"></i></div></div>`).join('');
+ const why=top.factors.map(x=>`<div class="kv"><span>${esc(x.text)}</span><b style="color:${x.delta>=0?'var(--sage)':'var(--rose)'}">${x.delta>0?'+':''}${x.delta}</b></div>`).join('');
+ const hz=f.days.filter(d=>d.hazard).map(d=>`<div class="warnbox" style="margin:8px 0"><b>${dayName(d.date,f.days.indexOf(d))}:</b> ${esc(d.hazard)}</div>`).join('');
+ let rank='';
+ if((f.ice==='no'||f.water_est_f>36)&&f.ranking.length)rank=`<hr><div class="kicker">Best bets for species in season</div>${f.ranking.map(r=>`<div class="kv"><span>${esc(r.name)}</span><b>${r.species.length?esc(r.species.join(', ')):'—'}</b></div>`).join('')}`;
+ else rank=`<div class="note">Water is estimated near freezing, so the open-water species ranking is skipped.</div>`;
+ const lakes=f.lakes.map(l=>{const sp=l.shares?Object.entries(l.shares).map(([k,v])=>`${k} ${v}%`).join(', '):'not loaded yet';return `<div class="lake"><div class="h">${esc(l.name)}<span>${l.acres} ac · ${l.max_depth_ft} ft</span></div><p><b>Access:</b> ${esc(l.access)}</p><p><b>Fish (share of DNR survey catch):</b> ${esc(sp)}</p><p>${esc(l.notes)} <i>${esc(l.survey)}.</i></p></div>`}).join('');
+ return `<section class="card ${f.stale?'stale':''}"><div class="kicker">On the water</div><h2>Fishing: ${top.label.toLowerCase()} today</h2><div class="sub">${top.score}/100 from weather alone. Estimated water ${f.water_est_f}°F (a guess from air temperature). Almanac moon rating: ${esc(f.moon_rating)}, which is folklore.</div>${ice}<div class="fdays">${days}</div>${hz}<div class="note">Why today scored this way:</div>${why}${rank}<hr><div class="kicker">Public-access lakes nearby</div>${lakes}<div class="soft"><b>Read this.</b> The scores are a rule-of-thumb tally of weather, not a catch forecast. Fish mixes come from Wisconsin DNR surveys that may be years old. Binder Lake has no public data, so it isn't scored. Check current DNR regulations. Ice thickness is never estimated here: check it yourself, and carry picks and a flotation device.</div></section>`}
+let SPORT_TAB=0;
+function gameLine(g){if(!g)return'<span>—</span>';
+ const vs=g.home?'vs':'at';const when=T(g.date,{weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});
+ if(g.state==='post'){const w=g.winner===true?'W':g.winner===false?'L':'';return `<span><b class="${w}">${w}</b> ${g.us_score}–${g.opp_score} ${vs} ${esc(g.opp)}</span><span>${new Date(g.date).toLocaleDateString('en-US',{timeZone:DATA.place.tz,month:'short',day:'numeric'})}</span>`}
+ return `<span><b>${vs} ${esc(g.opp)}</b>${g.state==='in'?' · LIVE '+esc(g.detail||''):''}</span><span>${when}${g.broadcast.length?' · '+esc(g.broadcast.join(', ')):''}</span>`}
+function sportsCard(){const s=DATA.sports;if(!s)return'';
+ const tabs=s.map((g,i)=>`<button class="${i===SPORT_TAB?'on':''}" data-i="${i}">${esc(g.label)}</button>`).join('');
+ const g=s[SPORT_TAB];
+ const body=g.teams.map(t=>`<div class="team"><div class="n">${t.emoji||''} ${esc(t.label)}</div>${t.error?'<div class="sub">Could not load.</div>':`<div class="g">${gameLine(t.last)}</div><div class="g">${gameLine(t.next)}</div>`}</div>`).join('');
+ return `<section class="card ${s.stale?'stale':''}"><div class="kicker">The scoreboard</div><h2>Minnesota sports</h2><div class="sub">Last result, then next game.</div><div class="seg">${tabs}</div>${body}</section>`}
+
+/* ---------- song of the day (Internet Archive Live Music Archive) ---------- */
+const SONGS=[
+ ['Midnight in Harlem','Tedeschi Trucks Band','Slow-burning soul with a long, glowing guitar line.'],
+ ['Bound for Glory','Tedeschi Trucks Band','A big, hopeful build.'],
+ ['Learn How to Love','Tedeschi Trucks Band','Warm and open-hearted.'],
+ ["Don't Let Me Slide",'Tedeschi Trucks Band','Driving and bright, with horns.'],
+ ['Made Up Mind','Tedeschi Trucks Band','A steady groove that keeps lifting.'],
+ ['Do I Look Worried','Tedeschi Trucks Band','Blues with a swagger.'],
+ ['Part of Me','Tedeschi Trucks Band','Loose, rolling and generous.'],
+ ['Anyhow','Tedeschi Trucks Band','A bluesy slow-simmer.'],
+ ['Let Me Get By','Tedeschi Trucks Band','Gospel-sized and open-throated.'],
+ ['Laugh About It','Tedeschi Trucks Band','Easy-going, with room to stretch out.'],
+ ['I Want More','Tedeschi Trucks Band','Big, restless and full of horns.'],
+ ['Right on Time','Tedeschi Trucks Band','A bluesy swing.'],
+ ["Don't Know What It Means",'Tedeschi Trucks Band','A rolling, thoughtful groove.',['dontknowwhatitmeans']],
+ ['Anyday','Derek and the Dominos cover','A classic, taken for a long ride.'],
+ ['Keep On Growing','Derek and the Dominos cover','Clean, joyful and driving.'],
+ ['Get Out of My Life, Woman','Allen Toussaint cover','A funky, strutting cover.'],
+ ['Delta Lady','Leon Russell cover','A big sing-along.'],
+ ['The Dark End of the Street','Soul classic cover','Slow and aching.'],
+ ['Let Me Roll It','Paul McCartney cover','A heavy, slinky cover.'],
+ ['I Walk on Guilded Splinters','Dr. John cover','Swampy and mysterious.'],
+ ['Sing a Simple Song','Sly and the Family Stone cover','A joyful, funky horn party.'],
+ ['I Want to Take You Higher','Sly and the Family Stone cover','A celebration that builds and builds.'],
+ ['Soul Sweet Song','Tedeschi Trucks Band','Sweet and slow-moving.'],
+ ['Joyful Noise','Derek Trucks Band','Spiritual jazz-blues, all instrumental.'],
+ ['Down in the Flood','Derek Trucks Band','Rolling water, rolling slide guitar.'],
+ ['Already Free','Derek Trucks Band','Loose and easy.'],
+ ['Something to Make You Happy','Derek Trucks Band','A bright, blues-rock groove.'],
+ ['Sahib Teri Bandi','Derek Trucks Band','Raga-inspired slide guitar.'],
+ ['Get What You Deserve','Derek Trucks Band','A rock-and-soul stomper.']
+];
+function songCard(){const s=SONGS[Math.floor(seedRand('ttb|'+DATA.today)()*SONGS.length)];
+ const vinyl='<svg class="vinyl" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#06110e" stroke="rgba(243,234,211,.3)"/><circle cx="32" cy="32" r="24" fill="none" stroke="rgba(243,234,211,.12)"/><circle cx="32" cy="32" r="18" fill="none" stroke="rgba(243,234,211,.12)"/><circle cx="32" cy="32" r="10" fill="#d9b26f"/><circle cx="32" cy="32" r="2" fill="#06110e"/></svg>';
+ SONG_NOW=s;
+ return `<section class="card" id="song"><div class="kicker">Song of the day</div><div id="songBox"><div class="song">${vinyl}<div><div class="t">${esc(s[0])}</div><div class="m">${esc(s[1])}</div></div></div><div class="v">${esc(s[2])}</div></div>
+ <div class="player" id="player" hidden><button class="pp" id="pp" disabled aria-label="Play"></button><div class="pinfo"><div class="pt" id="pt">Finding a live recording…</div><div class="pbar"><i id="pbar"></i></div><div class="ps"><span id="pcur">0:00</span><span id="pdur"></span></div></div><button class="nx" id="nx" hidden aria-label="Try another recording"><svg viewBox="0 0 24 24"><path d="M6 6v12l8.5-6zM16 6h2v12h-2z"/></svg></button></div></section>`}
+let SONG_NOW=null;
+function setupPlayer(song,dayKey){
+ const ICON_PLAY='<svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>',ICON_PAUSE='<svg viewBox="0 0 24 24"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>';
+ const pp=$('pp'),pt=$('pt'),bar=$('pbar'),pcur=$('pcur'),pdur=$('pdur'),nx=$('nx'),player=$('player');
+ const yt='https://www.youtube.com/results?search_query='+encodeURIComponent(song[0]+' Tedeschi Trucks Derek Trucks live');
+ const fallback='<a class="btn" href="'+yt+'" target="_blank" rel="noopener">Find it on YouTube →</a>';
+ const showFallback=()=>{player.hidden=true;$('songBox').insertAdjacentHTML('beforeend',fallback)};
+ if(!window.fetch||!window.Audio){showFallback();return}
+ player.hidden=false;pp.innerHTML=ICON_PLAY;
+ const clean=s=>String(s||'').toLowerCase().replace(/[^a-z0-9]+/g,'');
+ const aliases=(song[3]||[song[0]]).map(clean);
+ const getJSON=u=>fetch(u).then(r=>{if(!r.ok)throw new Error('http '+r.status);return r.json()});
+ const search=()=>{const q='collection:(TedeschiTrucksBand OR DerekTrucksBand) AND mediatype:etree AND format:"VBR MP3" AND description:"'+song[0].replace(/"/g,'')+'"';
+  return getJSON('https://archive.org/advancedsearch.php?q='+encodeURIComponent(q)+'&fl%5B%5D=identifier&fl%5B%5D=title&sort%5B%5D=downloads+desc&rows=15&output=json').then(j=>(j.response&&j.response.docs)||[])};
+ const seededOrder=list=>{const rnd=seedRand('ttb-rec|'+dayKey),a=list.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(rnd()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+ const pickTrack=files=>{let best=null,bs=0;files.forEach(f=>{if(!/\.mp3$/i.test(f.name)||!f.title)return;const t=clean(f.title);aliases.forEach(a=>{const sc=t===a?3:t.indexOf(a)===0?2:t.indexOf(a)>-1?1:0;if(sc>bs){best=f;bs=sc}})});return best};
+ const resolveDoc=doc=>getJSON('https://archive.org/metadata/'+encodeURIComponent(doc.identifier)).then(m=>{const f=pickTrack(m.files||[]);if(!f)return null;
+  const enc=f.name.split('/').map(encodeURIComponent).join('/');let title=m.metadata&&m.metadata.title;if(title&&title.join)title=title[0];
+  return{src:(m.d1&&m.dir)?'https://'+m.d1+m.dir+'/'+enc:'https://archive.org/download/'+encodeURIComponent(doc.identifier)+'/'+enc,alt:'https://archive.org/download/'+encodeURIComponent(doc.identifier)+'/'+enc,show:title||doc.title||doc.identifier,date:(/\d{4}-\d{2}-\d{2}/.exec(doc.identifier)||[''])[0]}});
+ let queue=[],qi=0,current=null,triedAlt=false,shown=0;const au=new Audio();au.preload='metadata';
+ const nextRecording=()=>{if(qi>=queue.length)return Promise.resolve(null);const doc=queue[qi++];return resolveDoc(doc).catch(()=>null).then(r=>r||nextRecording())};
+ const fmt=sec=>{if(!isFinite(sec))return'';const m=Math.floor(sec/60),s=Math.floor(sec%60);return m+':'+(s<10?'0':'')+s};
+ const label=rec=>'Live · '+(rec.date||'')+(rec.show?' · '+rec.show.replace(/^(Tedeschi Trucks Band|Derek Trucks Band)\s*(Live)?\s*(at|on)?\s*/i,''):'');
+ const load=(rec,autoplay)=>{current=rec;triedAlt=false;au.src=rec.src;pt.textContent=label(rec);bar.style.width='0';pcur.textContent='0:00';pdur.textContent='';pp.disabled=false;
+  if('mediaSession' in navigator&&window.MediaMetadata){navigator.mediaSession.metadata=new MediaMetadata({title:song[0],artist:'Tedeschi Trucks Band / Derek Trucks Band',album:label(rec)});navigator.mediaSession.setActionHandler('play',()=>au.play());navigator.mediaSession.setActionHandler('pause',()=>au.pause())}
+  if(autoplay)au.play().catch(()=>{})};
+ const advance=autoplay=>{pt.textContent='Finding another recording…';pp.disabled=true;return nextRecording().then(rec=>{if(rec){load(rec,autoplay);shown++}else{pt.textContent=shown?'That’s all the recordings I could find for this song.':'No recording found today.';if(!shown)showFallback();else pp.disabled=false}})};
+ pp.addEventListener('click',()=>{if(!current)return;if(au.paused)au.play().catch(()=>{pt.textContent='Tap play again to start.'});else au.pause()});
+ nx.addEventListener('click',()=>{au.pause();advance(true)});
+ au.addEventListener('play',()=>{pp.innerHTML=ICON_PAUSE;pp.setAttribute('aria-label','Pause')});
+ au.addEventListener('pause',()=>{pp.innerHTML=ICON_PLAY;pp.setAttribute('aria-label','Play')});
+ au.addEventListener('ended',()=>{pp.innerHTML=ICON_PLAY;bar.style.width='0'});
+ au.addEventListener('loadedmetadata',()=>{pdur.textContent=fmt(au.duration)});
+ au.addEventListener('timeupdate',()=>{pcur.textContent=fmt(au.currentTime);if(au.duration)bar.style.width=(au.currentTime/au.duration*100).toFixed(1)+'%'});
+ au.addEventListener('error',()=>{if(current&&!triedAlt&&current.alt&&au.src.indexOf('/download/')===-1){triedAlt=true;au.src=current.alt;au.play().catch(()=>{});return}advance(true)});
+ search().then(docs=>{queue=seededOrder(docs);if(!queue.length)throw new Error('none');return nextRecording()}).then(rec=>{if(!rec)throw new Error('nomatch');shown=1;nx.hidden=false;load(rec,false)}).catch(showFallback)}
+
+/* ---------- hero + page ---------- */
+function hero(){const p=DATA.place;const hr=+new Date().toLocaleString('en-US',{timeZone:p.tz,hour:'numeric',hour12:false})%24;
+ $('greet').textContent=hr<5?'Up late,':hr<12?'Good morning,':hr<17?'Good afternoon,':hr<21?'Good evening,':'Good night,';
+ $('who').textContent=p.greeting_name||p.short;
+ $('today').textContent=new Date().toLocaleDateString('en-US',{timeZone:p.tz,weekday:'long',month:'long',day:'numeric'})+' · '+p.short;
+ const w=DATA.weather,s=DATA.sun,m=DATA.moon;let h='';
+ if(w){const n=w.now;h+=`<div><span class="big">${n.temp}°</span><span class="cond">${wx(n.code)[0]}</span></div>`}
+ const bits=[];if(s&&s.today)bits.push(`Sun <b>${t12(s.today.sunrise)}</b> – <b>${t12(s.today.sunset)}</b>`);if(m)bits.push(`<b>${m.phase}</b>, ${m.illumination}% lit`);
+ if(bits.length)h+=`<div class="meta">${bits.join(' · ')}</div>`;
+ $('heroNow').innerHTML=h;
+ let st='';const r=seedRand('stars');for(let i=0;i<36;i++){const x=r()*390,y=r()*190,rad=.5+r()*1.2;st+=`<circle class="star ${i%3===0?'tw':''}" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${rad.toFixed(1)}" fill="#f3ead3" opacity="${(.3+r()*.6).toFixed(2)}" style="animation-delay:${(r()*3).toFixed(1)}s"/>`}
+ $('stars').innerHTML=st}
+let SONG_READY=false;
+function render(){const a=$('app');const keep=$('song');a.innerHTML='';
+ const parts=[songCard(),weatherCard(),skyCard(),fishCard(),wildCard(),sportsCard(),seasonCard()];
+ const frag=document.createElement('div');frag.innerHTML=parts.join('');
+ while(frag.firstChild)a.appendChild(frag.firstChild);
+ if(keep){const fresh=$('song');if(fresh)fresh.replaceWith(keep)}
+ a.querySelectorAll('[data-i]').forEach(b=>b.onclick=()=>{SPORT_TAB=+b.dataset.i;render()});
+ a.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>{WG=+b.dataset.w;WQ='';render()});
+ const wq=$('wq');if(wq)wq.oninput=e=>{WQ=e.target.value;const pos=e.target.selectionStart;render();const n=$('wq');n.focus();n.setSelectionRange(pos,pos)};
+ if(!SONG_READY){SONG_READY=true;setupPlayer(SONG_NOW,DATA.today)}}
+function boot(){hero();render();
+ const gen=T(DATA.generated,{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});
+ $('foot').innerHTML=`Updated ${gen}. Weather: <a href="https://open-meteo.com/">Open-Meteo.com</a> (CC BY 4.0). Scores: ESPN public data. Lakes: Wisconsin DNR. Sightings: <a href="https://www.inaturalist.org/">iNaturalist</a> and <a href="https://ebird.org/">eBird</a>, photos by the observers. Music: fan recordings on the <a href="https://archive.org/details/etree">Internet Archive</a>.${DATA.errors&&DATA.errors.length?'<br>Couldn’t refresh: '+DATA.errors.join(', ')+' (showing older data where available).':''}`}
+fetch('data.json?'+Date.now()).then(r=>r.json()).then(d=>{DATA=d;if(!d.place){$('app').innerHTML='<section class="card"><div class="sub">No data yet. Run the “Update daily page” workflow once from the Actions tab.</div></section>';return}boot()}).catch(()=>{$('app').innerHTML='<section class="card"><div class="sub">Could not load data.json.</div></section>'});
+</script></body></html>

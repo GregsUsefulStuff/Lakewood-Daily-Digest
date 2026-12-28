@@ -1,0 +1,351 @@
+{
+  "place": {
+    "name": "Lakewood, WI",
+    "short": "Lakewood",
+    "lat": 45.3008,
+    "lng": -88.5233,
+    "tz": "America/Chicago",
+    "elevation_m": 390,
+    "greeting_name": "Pat"
+  },
+  "sports_groups": [
+    {
+      "id": "pro",
+      "label": "Minnesota pro teams",
+      "teams": [
+        {
+          "id": "vikings",
+          "label": "Vikings",
+          "emoji": "🏈",
+          "sport": "football",
+          "league": "nfl",
+          "match": "Minnesota Vikings"
+        },
+        {
+          "id": "twins",
+          "label": "Twins",
+          "emoji": "⚾",
+          "sport": "baseball",
+          "league": "mlb",
+          "match": "Minnesota Twins"
+        },
+        {
+          "id": "wolves",
+          "label": "Timberwolves",
+          "emoji": "🏀",
+          "sport": "basketball",
+          "league": "nba",
+          "match": "Minnesota Timberwolves"
+        },
+        {
+          "id": "lynx",
+          "label": "Lynx",
+          "emoji": "🏀",
+          "sport": "basketball",
+          "league": "wnba",
+          "match": "Minnesota Lynx"
+        },
+        {
+          "id": "wild",
+          "label": "Wild",
+          "emoji": "🏒",
+          "sport": "hockey",
+          "league": "nhl",
+          "match": "Minnesota Wild"
+        },
+        {
+          "id": "united",
+          "label": "Minnesota United",
+          "emoji": "⚽",
+          "sport": "soccer",
+          "league": "usa.1",
+          "match": "Minnesota United FC"
+        }
+      ]
+    },
+    {
+      "id": "gophers",
+      "label": "Golden Gophers",
+      "teams": [
+        {
+          "id": "gopher-fb",
+          "label": "Football",
+          "emoji": "🏈",
+          "sport": "football",
+          "league": "college-football",
+          "match": "Minnesota Golden Gophers"
+        },
+        {
+          "id": "gopher-mh",
+          "label": "Men's hockey",
+          "emoji": "🏒",
+          "sport": "hockey",
+          "league": "mens-college-hockey",
+          "match": "Minnesota Golden Gophers"
+        },
+        {
+          "id": "gopher-wh",
+          "label": "Women's hockey",
+          "emoji": "🏒",
+          "sport": "hockey",
+          "league": "womens-college-hockey",
+          "match": "Minnesota Golden Gophers"
+        }
+      ]
+    }
+  ],
+  "lakes": [
+    {
+      "id": "wheeler",
+      "name": "Wheeler Lake",
+      "acres": 293,
+      "max_depth_ft": 35,
+      "access": "One public boat landing (Town of Lakewood, Wheeler Lake Lane)",
+      "survey": "DNR comprehensive survey, 2022",
+      "shares": {
+        "walleye": 29,
+        "largemouth bass": 17,
+        "rock bass": 16,
+        "northern pike": 10,
+        "bluegill": 8
+      },
+      "notes": "Walleye stocked 2014-2021; 12 species total. Walleye: 18-inch minimum, 3 per day. Panfish: 10 per day. Largemouth: no minimum, 5 per day."
+    },
+    {
+      "id": "boot",
+      "name": "Boot Lake",
+      "acres": 235,
+      "max_depth_ft": 38,
+      "access": "USFS boat landing, beach and a 36-site campground",
+      "survey": "DNR comprehensive survey, 2024",
+      "shares": {
+        "rock bass": 40,
+        "walleye": 17,
+        "largemouth bass": 15,
+        "yellow perch": 7,
+        "bluegill": 7,
+        "smallmouth bass": 4,
+        "northern pike": 4
+      },
+      "notes": "Walleye stocked every other year since 2013. DNR no longer stocks musky here because they underperformed."
+    },
+    {
+      "id": "paya",
+      "name": "Paya Lake",
+      "acres": 121,
+      "max_depth_ft": 40,
+      "access": "One public boat landing, limited parking",
+      "survey": "DNR bass and panfish survey, 2023",
+      "shares": {
+        "rock bass": 28,
+        "largemouth bass": 16,
+        "smallmouth bass": 11,
+        "bluegill": 10
+      },
+      "notes": "DNR reports bass doing very well and bluegill declining sharply. Smallmouth: 14-inch minimum. Largemouth have a protected slot (check current regs). Bass bag 5, panfish 10."
+    },
+    {
+      "id": "archibald",
+      "name": "Archibald Lake",
+      "acres": 392,
+      "max_depth_ft": 50,
+      "access": "Public boat landing",
+      "survey": "Species details not loaded yet (DNR creel survey 2011-12 exists)",
+      "shares": null,
+      "notes": "Not included in the lake ranking until its survey data is added."
+    }
+  ],
+  "links": {
+    "spring_map": "https://www.usanpn.org/data/maps/spring",
+    "fall_color": "https://www.travelwisconsin.com/fall-color-report"
+  },
+  "watch": {
+    "1": [
+      "Ice fishing season, if the ice is safe (check it yourself)",
+      "Fresh snow shows tracks: look for deer, fox, otter and snowshoe hare",
+      "Great horned owls start calling on cold, still evenings"
+    ],
+    "2": [
+      "Days are getting noticeably longer: watch the sunrise time",
+      "Good tracking snow after a fresh fall",
+      "Bald eagles may start working on nests"
+    ],
+    "3": [
+      "Maple sap runs on days above freezing after freezing nights",
+      "Sandhill cranes and robins start returning when the snow retreats",
+      "Woodcock begin their evening display flights once the ground thaws"
+    ],
+    "4": [
+      "Ice-out on the lakes (timing varies a lot by lake and year)",
+      "Loons return once there is open water",
+      "Walleye and pike move to the shallows around ice-out"
+    ],
+    "5": [
+      "Warblers and other migrants pass through, best early in the morning",
+      "Spring wildflowers on the forest floor, like trillium",
+      "Lilacs and early shrubs leaf out and bloom"
+    ],
+    "6": [
+      "Loon chicks on the lakes",
+      "Longest days of the year around the 21st",
+      "Fireflies on warm, humid evenings"
+    ],
+    "7": [
+      "Wild blueberries start ripening",
+      "Meteor showers need dark, clear nights: check the moon first",
+      "Warm water means bass and panfish are active"
+    ],
+    "8": [
+      "Berries and early mushrooms in the woods",
+      "Perseids meteor shower around Aug 12 (moon-dependent)",
+      "Shorebirds and early migrants start moving south"
+    ],
+    "9": [
+      "Leaves begin to turn, usually first in low, wet spots",
+      "Geese and cranes start moving",
+      "Cooling water gets walleye and pike more active"
+    ],
+    "10": [
+      "Peak fall color in much of the north, with a week or two of variation",
+      "Tamaracks turn gold late in the month",
+      "Last chance for open-water fishing before freeze-up"
+    ],
+    "11": [
+      "Leaves are down and the woods open up",
+      "Deer hunting seasons: wear blaze orange in the woods",
+      "Lakes start skimming over in the coldest weeks"
+    ],
+    "12": [
+      "First ice forms on small lakes, and it is not safe by default",
+      "Winter birds at feeders: chickadees, nuthatches, redpolls some years",
+      "Longest nights of the year around the 21st"
+    ]
+  },
+  "birds": {
+    "1": [
+      "Bald eagles: pairs begin to hang around their nest territories, and some start adding sticks late in the month",
+      "Great horned owls: nesting starts early, so listen for hooting at dusk and before dawn",
+      "Feeder regulars: chickadees, nuthatches, woodpeckers, blue jays. Some years bring redpolls, pine siskins or evening grosbeaks from the north"
+    ],
+    "2": [
+      "Bald eagles: courtship and nest repair, often on lake shores with big white pines",
+      "Great horned owls are likely on eggs by now",
+      "Look for northern owls and rough-legged hawks on open ground in some winters",
+      "Chickadees and cardinals start singing on sunny mornings"
+    ],
+    "3": [
+      "Bald eagles: incubating on nests; look for a white head showing above the nest rim",
+      "Early migrants return as the snow melts: robins, red-winged blackbirds, grackles, killdeer",
+      "Sandhill cranes and Canada geese follow open water and fields",
+      "Woodcock begin their evening display flights on thawed ground"
+    ],
+    "4": [
+      "Eagle nests: eaglets hatch in many nests by April, so watch for adults feeding and the nest going quiet and busy",
+      "Loons arrive soon after the ice goes out, and ducks stop on open water",
+      "Ruffed grouse drumming in the woods in early morning",
+      "Early warblers and sparrows start arriving late in the month"
+    ],
+    "5": [
+      "Peak warbler migration: the best mornings are after a south wind overnight",
+      "Hummingbirds, orioles and rose-breasted grosbeaks arrive and use feeders",
+      "Loons start nesting at the water's edge on quiet lakes",
+      "Whip-poor-wills and nighthawks come back late in the month"
+    ],
+    "6": [
+      "Loon chicks often ride on their parents' backs",
+      "Eagle nestlings are big and almost feathered, and may be seen standing in the nest",
+      "Songbirds are feeding young, so watch for adults carrying food",
+      "Evening is the time for owls and whip-poor-wills"
+    ],
+    "7": [
+      "Young eagles are fledging or have just fledged, so look for them perched near the nest",
+      "Loon families on the lakes",
+      "Fledgling songbirds begging for food at the feeders",
+      "Hummingbirds at their busiest"
+    ],
+    "8": [
+      "Juvenile eagles are learning to hunt, and are mostly brown without a white head",
+      "Shorebirds and early warblers start moving south",
+      "Hummingbirds fatten up on feeders before leaving",
+      "Loons start gathering on bigger lakes later in the month"
+    ],
+    "9": [
+      "Warblers and other songbirds move south again, with good mornings after a cold front",
+      "Broad-winged hawk migration, strongest in mid-September",
+      "Hummingbirds leave, so take feeders down a couple of weeks after the last one",
+      "Sandhill cranes gather in flocks"
+    ],
+    "10": [
+      "Geese, ducks and swans stage on lakes and move south",
+      "Late migrants: sparrows (juncos and white-throated), kinglets, golden eagles are possible on ridges",
+      "Pine siskins and redpolls may arrive from the north",
+      "Loons leave as the ice approaches"
+    ],
+    "11": [
+      "Tundra swans and big duck flocks pass through on open water",
+      "Bald eagles gather where there is open water and fish",
+      "Snowy owls and rough-legged hawks can show up in open fields in some winters",
+      "Time to fill the feeders for winter"
+    ],
+    "12": [
+      "Winter feeder birds: chickadees, nuthatches, downy and hairy woodpeckers, blue jays",
+      "Bald eagles hunt on open water and along rivers",
+      "Christmas Bird Count season: local counts run from mid-December to early January",
+      "Watch for pine grosbeaks, redpolls and crossbills in the pines in some winters"
+    ]
+  },
+  "wildlife": {
+    "radius_miles": 20,
+    "window_days": 30,
+    "groups": [
+      {
+        "id": "birds",
+        "label": "Birds",
+        "emoji": "🐦",
+        "taxa": [
+          "Aves"
+        ],
+        "ebird": true,
+        "window_days": 14
+      },
+      {
+        "id": "mammals",
+        "label": "Mammals",
+        "emoji": "🦌",
+        "taxa": [
+          "Mammalia"
+        ],
+        "window_days": 60
+      },
+      {
+        "id": "herps",
+        "label": "Reptiles & amphibians",
+        "emoji": "🐸",
+        "taxa": [
+          "Reptilia",
+          "Amphibia"
+        ],
+        "window_days": 90
+      },
+      {
+        "id": "fish",
+        "label": "Fish",
+        "emoji": "🐟",
+        "taxa": [
+          "Actinopterygii"
+        ],
+        "window_days": 90
+      },
+      {
+        "id": "bugs",
+        "label": "Insects & spiders",
+        "emoji": "🦋",
+        "taxa": [
+          "Insecta",
+          "Arachnida"
+        ],
+        "window_days": 60
+      }
+    ]
+  }
+}
