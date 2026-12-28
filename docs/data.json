@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T11:30:19+00:00",
+ "generated": "2026-12-28T22:28:22+00:00",
  "today": "2026-12-28",
  "place": {
   "name": "Lakewood, WI",
@@ -27,277 +27,277 @@
  },
  "weather": {
   "now": {
-   "temp": 15,
-   "feels": 8,
-   "humidity": 72,
-   "code": 0,
-   "wind": 2,
-   "gust": 2,
-   "wind_dir": 347,
-   "cloud": 0,
-   "pressure_hpa": 1026.1,
-   "pressure_inhg": 30.3,
-   "pressure_trend": "steady",
-   "pressure_change_3h_hpa": 0.4
+   "temp": 30,
+   "feels": 25,
+   "humidity": 86,
+   "code": 3,
+   "wind": 0,
+   "gust": 6,
+   "wind_dir": 212,
+   "cloud": 100,
+   "pressure_hpa": 1023.1,
+   "pressure_inhg": 30.21,
+   "pressure_trend": "falling",
+   "pressure_change_3h_hpa": -1.9
   },
   "next_hours": [
    {
-    "time": "2026-12-28T05:00",
-    "temp": 16,
-    "pop": 0,
-    "code": 0,
-    "wind": 0
-   },
-   {
-    "time": "2026-12-28T06:00",
-    "temp": 15,
-    "pop": 0,
-    "code": 0,
-    "wind": 1
-   },
-   {
-    "time": "2026-12-28T07:00",
-    "temp": 14,
-    "pop": 0,
-    "code": 3,
-    "wind": 5
-   },
-   {
-    "time": "2026-12-28T08:00",
-    "temp": 14,
-    "pop": 0,
-    "code": 3,
-    "wind": 2
-   },
-   {
-    "time": "2026-12-28T09:00",
-    "temp": 16,
-    "pop": 0,
-    "code": 3,
-    "wind": 1
-   },
-   {
-    "time": "2026-12-28T10:00",
-    "temp": 18,
-    "pop": 0,
-    "code": 3,
-    "wind": 2
-   },
-   {
-    "time": "2026-12-28T11:00",
-    "temp": 21,
-    "pop": 0,
-    "code": 3,
-    "wind": 3
-   },
-   {
-    "time": "2026-12-28T12:00",
-    "temp": 23,
-    "pop": 0,
-    "code": 3,
-    "wind": 5
-   },
-   {
-    "time": "2026-12-28T13:00",
-    "temp": 24,
-    "pop": 0,
-    "code": 3,
-    "wind": 4
-   },
-   {
-    "time": "2026-12-28T14:00",
-    "temp": 24,
-    "pop": 0,
-    "code": 3,
-    "wind": 4
-   },
-   {
-    "time": "2026-12-28T15:00",
-    "temp": 25,
-    "pop": 0,
-    "code": 3,
-    "wind": 4
-   },
-   {
     "time": "2026-12-28T16:00",
-    "temp": 24,
+    "temp": 30,
     "pop": 0,
     "code": 3,
-    "wind": 3
+    "wind": 2
    },
    {
     "time": "2026-12-28T17:00",
-    "temp": 22,
+    "temp": 28,
     "pop": 0,
     "code": 3,
-    "wind": 3
+    "wind": 0
    },
    {
     "time": "2026-12-28T18:00",
-    "temp": 22,
-    "pop": 0,
-    "code": 3,
-    "wind": 2
-   },
-   {
-    "time": "2026-12-28T19:00",
-    "temp": 21,
-    "pop": 0,
-    "code": 3,
-    "wind": 2
-   },
-   {
-    "time": "2026-12-28T20:00",
-    "temp": 20,
-    "pop": 0,
-    "code": 3,
-    "wind": 1
-   },
-   {
-    "time": "2026-12-28T21:00",
-    "temp": 20,
-    "pop": 0,
-    "code": 3,
-    "wind": 2
-   },
-   {
-    "time": "2026-12-28T22:00",
-    "temp": 21,
+    "temp": 27,
     "pop": 0,
     "code": 3,
     "wind": 4
    },
    {
+    "time": "2026-12-28T19:00",
+    "temp": 26,
+    "pop": 0,
+    "code": 3,
+    "wind": 4
+   },
+   {
+    "time": "2026-12-28T20:00",
+    "temp": 26,
+    "pop": 0,
+    "code": 3,
+    "wind": 3
+   },
+   {
+    "time": "2026-12-28T21:00",
+    "temp": 26,
+    "pop": 0,
+    "code": 3,
+    "wind": 0
+   },
+   {
+    "time": "2026-12-28T22:00",
+    "temp": 27,
+    "pop": 0,
+    "code": 3,
+    "wind": 1
+   },
+   {
     "time": "2026-12-28T23:00",
-    "temp": 21,
+    "temp": 26,
     "pop": 0,
     "code": 3,
     "wind": 3
    },
    {
     "time": "2026-12-29T00:00",
-    "temp": 22,
+    "temp": 26,
     "pop": 0,
     "code": 3,
     "wind": 4
    },
    {
     "time": "2026-12-29T01:00",
-    "temp": 21,
+    "temp": 26,
+    "pop": 0,
+    "code": 3,
+    "wind": 1
+   },
+   {
+    "time": "2026-12-29T02:00",
+    "temp": 25,
+    "pop": 0,
+    "code": 3,
+    "wind": 3
+   },
+   {
+    "time": "2026-12-29T03:00",
+    "temp": 25,
     "pop": 0,
     "code": 3,
     "wind": 4
    },
    {
-    "time": "2026-12-29T02:00",
-    "temp": 21,
+    "time": "2026-12-29T04:00",
+    "temp": 26,
     "pop": 0,
-    "code": 3,
-    "wind": 5
+    "code": 45,
+    "wind": 3
    },
    {
-    "time": "2026-12-29T03:00",
-    "temp": 21,
+    "time": "2026-12-29T05:00",
+    "temp": 26,
     "pop": 0,
+    "code": 45,
+    "wind": 3
+   },
+   {
+    "time": "2026-12-29T06:00",
+    "temp": 26,
+    "pop": 0,
+    "code": 45,
+    "wind": 4
+   },
+   {
+    "time": "2026-12-29T07:00",
+    "temp": 26,
+    "pop": 0,
+    "code": 45,
+    "wind": 4
+   },
+   {
+    "time": "2026-12-29T08:00",
+    "temp": 26,
+    "pop": 0,
+    "code": 45,
+    "wind": 3
+   },
+   {
+    "time": "2026-12-29T09:00",
+    "temp": 26,
+    "pop": 1,
+    "code": 45,
+    "wind": 4
+   },
+   {
+    "time": "2026-12-29T10:00",
+    "temp": 27,
+    "pop": 1,
+    "code": 45,
+    "wind": 4
+   },
+   {
+    "time": "2026-12-29T11:00",
+    "temp": 29,
+    "pop": 1,
+    "code": 45,
+    "wind": 4
+   },
+   {
+    "time": "2026-12-29T12:00",
+    "temp": 30,
+    "pop": 1,
+    "code": 3,
+    "wind": 3
+   },
+   {
+    "time": "2026-12-29T13:00",
+    "temp": 31,
+    "pop": 1,
     "code": 3,
     "wind": 2
    },
    {
-    "time": "2026-12-29T04:00",
-    "temp": 21,
-    "pop": 0,
+    "time": "2026-12-29T14:00",
+    "temp": 32,
+    "pop": 1,
     "code": 3,
-    "wind": 4
+    "wind": 2
+   },
+   {
+    "time": "2026-12-29T15:00",
+    "temp": 31,
+    "pop": 1,
+    "code": 1,
+    "wind": 3
    }
   ],
   "days": [
    {
     "date": "2026-12-28",
     "code": 3,
-    "hi": 25,
+    "hi": 33,
     "lo": 14,
     "precip": 0.0,
     "snow": 0.0,
     "wind": 6,
-    "gust": 12,
+    "gust": 17,
     "pop": 0
    },
    {
     "date": "2026-12-29",
     "code": 45,
-    "hi": 29,
-    "lo": 19,
+    "hi": 32,
+    "lo": 22,
     "precip": 0.0,
     "snow": 0.0,
-    "wind": 6,
-    "gust": 12,
+    "wind": 4,
+    "gust": 9,
     "pop": 1
    },
    {
     "date": "2026-12-30",
     "code": 3,
-    "hi": 35,
-    "lo": 25,
+    "hi": 36,
+    "lo": 19,
     "precip": 0.0,
     "snow": 0.0,
     "wind": 6,
-    "gust": 11,
-    "pop": 0
+    "gust": 14,
+    "pop": 1
    },
    {
     "date": "2026-12-31",
     "code": 3,
-    "hi": 35,
+    "hi": 36,
     "lo": 27,
     "precip": 0.0,
     "snow": 0.0,
-    "wind": 6,
-    "gust": 13,
-    "pop": 12
+    "wind": 4,
+    "gust": 16,
+    "pop": 24
    },
    {
     "date": "2027-01-01",
     "code": 3,
-    "hi": 34,
-    "lo": 27,
+    "hi": 35,
+    "lo": 28,
     "precip": 0.0,
     "snow": 0.0,
     "wind": 7,
     "gust": 16,
-    "pop": 8
-   },
-   {
-    "date": "2027-01-02",
-    "code": 2,
-    "hi": 32,
-    "lo": 26,
-    "precip": 0.0,
-    "snow": 0.0,
-    "wind": 5,
-    "gust": 18,
     "pop": 4
    },
    {
-    "date": "2027-01-03",
+    "date": "2027-01-02",
     "code": 3,
-    "hi": 34,
+    "hi": 35,
     "lo": 27,
     "precip": 0.0,
     "snow": 0.0,
+    "wind": 7,
+    "gust": 22,
+    "pop": 3
+   },
+   {
+    "date": "2027-01-03",
+    "code": 51,
+    "hi": 36,
+    "lo": 30,
+    "precip": 0.008,
+    "snow": 0.0,
     "wind": 8,
-    "gust": 23,
-    "pop": 21
+    "gust": 24,
+    "pop": 14
    }
   ]
  },
  "moon": {
   "phase": "Waning gibbous",
-  "illumination": 74,
-  "age_days": 19.4,
+  "illumination": 70,
+  "age_days": 19.9,
   "waxing": false,
-  "frac": 0.658,
+  "frac": 0.674,
   "rise": "2026-12-29T04:23+00:00",
-  "set": "2026-12-28T16:35+00:00",
+  "set": "2026-12-29T16:54+00:00",
   "next_new": "2027-01-07T20:24+00:00",
   "next_full": "2027-01-22T12:17+00:00",
   "next_first_quarter": "2027-01-15T20:34+00:00",
@@ -312,178 +312,13 @@
   "days": [
    {
     "date": "2026-12-28",
-    "score": 72,
+    "score": 74,
     "label": "Good",
     "factors": [
      {
       "name": "Wind",
       "delta": 10,
       "text": "Light wind (up to 6 mph)"
-     },
-     {
-      "name": "Precip",
-      "delta": 5,
-      "text": "Dry day"
-     },
-     {
-      "name": "Light",
-      "delta": 6,
-      "text": "Overcast, so fish feel safer in shallower water"
-     },
-     {
-      "name": "Temp trend",
-      "delta": -4,
-      "text": "Cooling off"
-     },
-     {
-      "name": "Pressure",
-      "delta": 5,
-      "text": "Slowly falling pressure (folklore favorite)"
-     }
-    ],
-    "hazard": null
-   },
-   {
-    "date": "2026-12-29",
-    "score": 76,
-    "label": "Great",
-    "factors": [
-     {
-      "name": "Wind",
-      "delta": 10,
-      "text": "Light wind (up to 6 mph)"
-     },
-     {
-      "name": "Precip",
-      "delta": 5,
-      "text": "Dry day"
-     },
-     {
-      "name": "Light",
-      "delta": 6,
-      "text": "Overcast, so fish feel safer in shallower water"
-     },
-     {
-      "name": "Temp trend",
-      "delta": 3,
-      "text": "Stable temperatures"
-     },
-     {
-      "name": "Pressure",
-      "delta": 2,
-      "text": "Steady pressure"
-     }
-    ],
-    "hazard": null
-   },
-   {
-    "date": "2026-12-30",
-    "score": 73,
-    "label": "Good",
-    "factors": [
-     {
-      "name": "Wind",
-      "delta": 10,
-      "text": "Light wind (up to 6 mph)"
-     },
-     {
-      "name": "Precip",
-      "delta": 5,
-      "text": "Dry day"
-     },
-     {
-      "name": "Light",
-      "delta": -3,
-      "text": "Bright and clear"
-     },
-     {
-      "name": "Temp trend",
-      "delta": 6,
-      "text": "Warming up"
-     },
-     {
-      "name": "Pressure",
-      "delta": 5,
-      "text": "Slowly falling pressure (folklore favorite)"
-     }
-    ],
-    "hazard": null
-   },
-   {
-    "date": "2026-12-31",
-    "score": 82,
-    "label": "Great",
-    "factors": [
-     {
-      "name": "Wind",
-      "delta": 10,
-      "text": "Light wind (up to 6 mph)"
-     },
-     {
-      "name": "Precip",
-      "delta": 5,
-      "text": "Dry day"
-     },
-     {
-      "name": "Light",
-      "delta": 6,
-      "text": "Overcast, so fish feel safer in shallower water"
-     },
-     {
-      "name": "Temp trend",
-      "delta": 6,
-      "text": "Warming up"
-     },
-     {
-      "name": "Pressure",
-      "delta": 5,
-      "text": "Slowly falling pressure (folklore favorite)"
-     }
-    ],
-    "hazard": null
-   },
-   {
-    "date": "2027-01-01",
-    "score": 71,
-    "label": "Good",
-    "factors": [
-     {
-      "name": "Wind",
-      "delta": 10,
-      "text": "Light wind (up to 7 mph)"
-     },
-     {
-      "name": "Precip",
-      "delta": 5,
-      "text": "Dry day"
-     },
-     {
-      "name": "Light",
-      "delta": 6,
-      "text": "Overcast, so fish feel safer in shallower water"
-     },
-     {
-      "name": "Temp trend",
-      "delta": 3,
-      "text": "Stable temperatures"
-     },
-     {
-      "name": "Pressure",
-      "delta": -3,
-      "text": "Pressure climbing fast"
-     }
-    ],
-    "hazard": null
-   },
-   {
-    "date": "2027-01-02",
-    "score": 71,
-    "label": "Good",
-    "factors": [
-     {
-      "name": "Wind",
-      "delta": 10,
-      "text": "Light wind (up to 5 mph)"
      },
      {
       "name": "Precip",
@@ -502,21 +337,21 @@
      },
      {
       "name": "Pressure",
-      "delta": 2,
-      "text": "Steady pressure"
+      "delta": 5,
+      "text": "Slowly falling pressure (folklore favorite)"
      }
     ],
     "hazard": null
    },
    {
-    "date": "2027-01-03",
-    "score": 79,
+    "date": "2026-12-29",
+    "score": 76,
     "label": "Great",
     "factors": [
      {
       "name": "Wind",
       "delta": 10,
-      "text": "Light wind (up to 8 mph)"
+      "text": "Light wind (up to 4 mph)"
      },
      {
       "name": "Precip",
@@ -535,8 +370,173 @@
      },
      {
       "name": "Pressure",
+      "delta": 2,
+      "text": "Steady pressure"
+     }
+    ],
+    "hazard": null
+   },
+   {
+    "date": "2026-12-30",
+    "score": 74,
+    "label": "Good",
+    "factors": [
+     {
+      "name": "Wind",
+      "delta": 10,
+      "text": "Light wind (up to 6 mph)"
+     },
+     {
+      "name": "Precip",
+      "delta": 5,
+      "text": "Dry day"
+     },
+     {
+      "name": "Light",
+      "delta": 1,
+      "text": "Partly cloudy"
+     },
+     {
+      "name": "Temp trend",
+      "delta": 3,
+      "text": "Stable temperatures"
+     },
+     {
+      "name": "Pressure",
       "delta": 5,
       "text": "Slowly falling pressure (folklore favorite)"
+     }
+    ],
+    "hazard": null
+   },
+   {
+    "date": "2026-12-31",
+    "score": 82,
+    "label": "Great",
+    "factors": [
+     {
+      "name": "Wind",
+      "delta": 10,
+      "text": "Light wind (up to 4 mph)"
+     },
+     {
+      "name": "Precip",
+      "delta": 5,
+      "text": "Dry day"
+     },
+     {
+      "name": "Light",
+      "delta": 6,
+      "text": "Overcast, so fish feel safer in shallower water"
+     },
+     {
+      "name": "Temp trend",
+      "delta": 6,
+      "text": "Warming up"
+     },
+     {
+      "name": "Pressure",
+      "delta": 5,
+      "text": "Slowly falling pressure (folklore favorite)"
+     }
+    ],
+    "hazard": null
+   },
+   {
+    "date": "2027-01-01",
+    "score": 69,
+    "label": "Good",
+    "factors": [
+     {
+      "name": "Wind",
+      "delta": 10,
+      "text": "Light wind (up to 7 mph)"
+     },
+     {
+      "name": "Precip",
+      "delta": 5,
+      "text": "Dry day"
+     },
+     {
+      "name": "Light",
+      "delta": 1,
+      "text": "Partly cloudy"
+     },
+     {
+      "name": "Temp trend",
+      "delta": 6,
+      "text": "Warming up"
+     },
+     {
+      "name": "Pressure",
+      "delta": -3,
+      "text": "Pressure climbing fast"
+     }
+    ],
+    "hazard": null
+   },
+   {
+    "date": "2027-01-02",
+    "score": 74,
+    "label": "Good",
+    "factors": [
+     {
+      "name": "Wind",
+      "delta": 10,
+      "text": "Light wind (up to 7 mph)"
+     },
+     {
+      "name": "Precip",
+      "delta": 5,
+      "text": "Dry day"
+     },
+     {
+      "name": "Light",
+      "delta": 1,
+      "text": "Partly cloudy"
+     },
+     {
+      "name": "Temp trend",
+      "delta": 3,
+      "text": "Stable temperatures"
+     },
+     {
+      "name": "Pressure",
+      "delta": 5,
+      "text": "Slowly falling pressure (folklore favorite)"
+     }
+    ],
+    "hazard": null
+   },
+   {
+    "date": "2027-01-03",
+    "score": 73,
+    "label": "Good",
+    "factors": [
+     {
+      "name": "Wind",
+      "delta": 10,
+      "text": "Light wind (up to 8 mph)"
+     },
+     {
+      "name": "Precip",
+      "delta": 2,
+      "text": "Just a little precipitation"
+     },
+     {
+      "name": "Light",
+      "delta": 6,
+      "text": "Overcast, so fish feel safer in shallower water"
+     },
+     {
+      "name": "Temp trend",
+      "delta": 3,
+      "text": "Stable temperatures"
+     },
+     {
+      "name": "Pressure",
+      "delta": 2,
+      "text": "Steady pressure"
      }
     ],
     "hazard": null
@@ -677,6 +677,146 @@
     "window_days": 14,
     "species": [
      {
+      "sci": "Melanerpes carolinus",
+      "common": "Red-bellied Woodpecker",
+      "photo": null,
+      "last": "2026-12-27",
+      "n": 1,
+      "max": 1,
+      "place": "YMCA Camp U-Nah-Li-Ya",
+      "notable": false,
+      "src": [
+       "eBird"
+      ],
+      "unconfirmed": false
+     },
+     {
+      "sci": "Dryobates pubescens",
+      "common": "Downy Woodpecker",
+      "photo": null,
+      "last": "2026-12-27",
+      "n": 1,
+      "max": 1,
+      "place": "YMCA Camp U-Nah-Li-Ya",
+      "notable": false,
+      "src": [
+       "eBird"
+      ],
+      "unconfirmed": false
+     },
+     {
+      "sci": "Dryocopus pileatus",
+      "common": "Pileated Woodpecker",
+      "photo": null,
+      "last": "2026-12-27",
+      "n": 1,
+      "max": 2,
+      "place": "YMCA Camp U-Nah-Li-Ya",
+      "notable": false,
+      "src": [
+       "eBird"
+      ],
+      "unconfirmed": false
+     },
+     {
+      "sci": "Colaptes auratus",
+      "common": "Northern Flicker",
+      "photo": null,
+      "last": "2026-12-27",
+      "n": 1,
+      "max": 1,
+      "place": "YMCA Camp U-Nah-Li-Ya",
+      "notable": false,
+      "src": [
+       "eBird"
+      ],
+      "unconfirmed": false
+     },
+     {
+      "sci": "Cyanocitta cristata",
+      "common": "Blue Jay",
+      "photo": null,
+      "last": "2026-12-27",
+      "n": 1,
+      "max": 2,
+      "place": "YMCA Camp U-Nah-Li-Ya",
+      "notable": false,
+      "src": [
+       "eBird"
+      ],
+      "unconfirmed": false
+     },
+     {
+      "sci": "Corvus brachyrhynchos",
+      "common": "American Crow",
+      "photo": null,
+      "last": "2026-12-27",
+      "n": 1,
+      "max": 4,
+      "place": "YMCA Camp U-Nah-Li-Ya",
+      "notable": false,
+      "src": [
+       "eBird"
+      ],
+      "unconfirmed": false
+     },
+     {
+      "sci": "Poecile atricapillus",
+      "common": "Black-capped Chickadee",
+      "photo": null,
+      "last": "2026-12-27",
+      "n": 1,
+      "max": 2,
+      "place": "YMCA Camp U-Nah-Li-Ya",
+      "notable": false,
+      "src": [
+       "eBird"
+      ],
+      "unconfirmed": false
+     },
+     {
+      "sci": "Sitta canadensis",
+      "common": "Red-breasted Nuthatch",
+      "photo": null,
+      "last": "2026-12-27",
+      "n": 1,
+      "max": 2,
+      "place": "YMCA Camp U-Nah-Li-Ya",
+      "notable": false,
+      "src": [
+       "eBird"
+      ],
+      "unconfirmed": false
+     },
+     {
+      "sci": "Certhia americana",
+      "common": "Brown Creeper",
+      "photo": null,
+      "last": "2026-12-27",
+      "n": 1,
+      "max": 1,
+      "place": "YMCA Camp U-Nah-Li-Ya",
+      "notable": false,
+      "src": [
+       "eBird"
+      ],
+      "unconfirmed": false
+     },
+     {
+      "sci": "Spinus pinus",
+      "common": "Pine Siskin",
+      "photo": null,
+      "last": "2026-12-27",
+      "n": 1,
+      "max": 2,
+      "place": "YMCA Camp U-Nah-Li-Ya",
+      "notable": false,
+      "src": [
+       "eBird"
+      ],
+      "unconfirmed": false
+     },
+     {
       "sci": "Buteo lagopus",
       "common": "Rough-legged Hawk",
       "photo": null,
@@ -711,20 +851,6 @@
       "last": "2026-12-27",
       "n": 1,
       "max": 3,
-      "place": "Freedom Corners Pond & Mile St./Range Line Rd. Farm Fields",
-      "notable": false,
-      "src": [
-       "eBird"
-      ],
-      "unconfirmed": false
-     },
-     {
-      "sci": "Cyanocitta cristata",
-      "common": "Blue Jay",
-      "photo": null,
-      "last": "2026-12-27",
-      "n": 1,
-      "max": 1,
       "place": "Freedom Corners Pond & Mile St./Range Line Rd. Farm Fields",
       "notable": false,
       "src": [
@@ -775,34 +901,6 @@
       "unconfirmed": false
      },
      {
-      "sci": "Melanerpes carolinus",
-      "common": "Red-bellied Woodpecker",
-      "photo": null,
-      "last": "2026-12-27",
-      "n": 1,
-      "max": 1,
-      "place": "000-Cottage Yard (Forest Co)",
-      "notable": false,
-      "src": [
-       "eBird"
-      ],
-      "unconfirmed": false
-     },
-     {
-      "sci": "Dryobates pubescens",
-      "common": "Downy Woodpecker",
-      "photo": null,
-      "last": "2026-12-27",
-      "n": 1,
-      "max": 2,
-      "place": "000-Cottage Yard (Forest Co)",
-      "notable": false,
-      "src": [
-       "eBird"
-      ],
-      "unconfirmed": false
-     },
-     {
       "sci": "Leuconotopicus villosus",
       "common": "Hairy Woodpecker",
       "photo": null,
@@ -817,68 +915,12 @@
       "unconfirmed": false
      },
      {
-      "sci": "Dryocopus pileatus",
-      "common": "Pileated Woodpecker",
-      "photo": null,
-      "last": "2026-12-27",
-      "n": 1,
-      "max": 2,
-      "place": "000-Cottage Yard (Forest Co)",
-      "notable": false,
-      "src": [
-       "eBird"
-      ],
-      "unconfirmed": false
-     },
-     {
-      "sci": "Corvus brachyrhynchos",
-      "common": "American Crow",
-      "photo": null,
-      "last": "2026-12-27",
-      "n": 1,
-      "max": 2,
-      "place": "000-Cottage Yard (Forest Co)",
-      "notable": false,
-      "src": [
-       "eBird"
-      ],
-      "unconfirmed": false
-     },
-     {
-      "sci": "Poecile atricapillus",
-      "common": "Black-capped Chickadee",
-      "photo": null,
-      "last": "2026-12-27",
-      "n": 1,
-      "max": 6,
-      "place": "000-Cottage Yard (Forest Co)",
-      "notable": false,
-      "src": [
-       "eBird"
-      ],
-      "unconfirmed": false
-     },
-     {
       "sci": "Sitta carolinensis",
       "common": "White-breasted Nuthatch",
       "photo": null,
       "last": "2026-12-27",
       "n": 1,
       "max": 3,
-      "place": "000-Cottage Yard (Forest Co)",
-      "notable": false,
-      "src": [
-       "eBird"
-      ],
-      "unconfirmed": false
-     },
-     {
-      "sci": "Sitta canadensis",
-      "common": "Red-breasted Nuthatch",
-      "photo": null,
-      "last": "2026-12-27",
-      "n": 1,
-      "max": 1,
       "place": "000-Cottage Yard (Forest Co)",
       "notable": false,
       "src": [
@@ -922,20 +964,6 @@
       "n": 1,
       "max": 2,
       "place": "000-Cottage Yard (Forest Co)",
-      "notable": false,
-      "src": [
-       "eBird"
-      ],
-      "unconfirmed": false
-     },
-     {
-      "sci": "Spinus pinus",
-      "common": "Pine Siskin",
-      "photo": null,
-      "last": "2026-12-25",
-      "n": 1,
-      "max": 4,
-      "place": "45°15'44.1\"N 88°44'48.5\"W",
       "notable": false,
       "src": [
        "eBird"
@@ -1242,33 +1270,16 @@
      "color": "124734",
      "name": "Minnesota Wild",
      "last": {
-      "date": "2026-12-27T00:00Z",
-      "state": "post",
-      "detail": "Final",
-      "home": true,
-      "neutral": false,
-      "opp": "Jets",
-      "opp_abbr": "WPG",
-      "us_score": "2",
-      "opp_score": "3",
-      "winner": false,
-      "broadcast": [
-       "ESPN+",
-       "MINNHL"
-      ],
-      "link": "https://www.espn.com/nhl/game/_/gameId/401893001/jets-wild"
-     },
-     "next": {
       "date": "2026-12-28T19:00Z",
-      "state": "pre",
-      "detail": "12/28 - 2:00 PM EST",
+      "state": "post",
+      "detail": "Final/OT",
       "home": true,
       "neutral": false,
       "opp": "Golden Knights",
       "opp_abbr": "VGK",
-      "us_score": null,
-      "opp_score": null,
-      "winner": null,
+      "us_score": "4",
+      "opp_score": "3",
+      "winner": true,
       "broadcast": [
        "ESPN+",
        "Scripps Sports",
@@ -1276,7 +1287,7 @@
       ],
       "link": "https://www.espn.com/nhl/game/_/gameId/401893012/golden-knights-wild"
      },
-     "then": {
+     "next": {
       "date": "2027-01-01T23:00Z",
       "state": "pre",
       "detail": "1/1 - 6:00 PM EST",
@@ -1292,6 +1303,24 @@
        "NHL Net"
       ],
       "link": "https://www.espn.com/nhl/game/_/gameId/401893046/wild-penguins"
+     },
+     "then": {
+      "date": "2027-01-03T00:00Z",
+      "state": "pre",
+      "detail": "1/2 - 7:00 PM EST",
+      "home": true,
+      "neutral": false,
+      "opp": "Blues",
+      "opp_abbr": "STL",
+      "us_score": null,
+      "opp_score": null,
+      "winner": null,
+      "broadcast": [
+       "Blues App",
+       "MINNHL",
+       "BN+"
+      ],
+      "link": "https://www.espn.com/nhl/game/_/gameId/401893053/blues-wild"
      }
     },
     {
