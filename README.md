@@ -34,6 +34,9 @@ I. **Actions**, **Update daily page**, **Run workflow** again.
 ## Song of the day
 Each day the page picks a song from the list near the bottom of `docs/index.html` (look for `SONGS`), then searches the Internet Archive's Live Music Archive from your browser for a Tedeschi Trucks Band or Derek Trucks Band recording of it. A skip button tries the next recording. If nothing is found it shows a YouTube search link. No key needed. To add a song, add a line like `['Song title','Who it's by','One-line mood']`.
 
+## Hunting seasons: update once a year
+The "Hunting seasons" card works out what is open and what's coming from the season table under `hunting` in `config.json`. Those dates are for the 2026-27 season. After the last one ends (June 2027) the card shows a red "out of date" notice. Each summer the DNR posts new dates at dnr.wisconsin.gov/topic/hunt/dates. Send me the new list and I'll update the table.
+
 ## Changing things
 - Place, teams, lakes, the monthly "look for this" list and links: edit `config.json` (the pencil icon on GitHub).
 - Page look: `docs/index.html`. The greeting name is `greeting_name` under `place` in `config.json`.

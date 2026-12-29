@@ -347,5 +347,203 @@
         "window_days": 60
       }
     ]
+  },
+  "hunting": {
+    "label": "2026-27",
+    "source": "Wisconsin DNR season dates",
+    "link": "https://dnr.wisconsin.gov/topic/hunt/dates",
+    "seasons": [
+      {
+        "id": "archery",
+        "group": "Deer",
+        "name": "Archery and crossbow deer",
+        "start": "2026-09-12",
+        "end": "2027-01-03",
+        "note": "Statewide. Runs to Jan 31 in a few metro and farmland counties."
+      },
+      {
+        "id": "youth",
+        "group": "Deer",
+        "name": "Youth and disabled gun deer hunt",
+        "start": "2026-10-10",
+        "end": "2026-10-11",
+        "note": "Statewide."
+      },
+      {
+        "id": "gun",
+        "group": "Deer",
+        "name": "Nine-day gun deer season",
+        "start": "2026-11-21",
+        "end": "2026-11-29",
+        "note": "The busiest week in the woods. All weapon types allowed."
+      },
+      {
+        "id": "muzz",
+        "group": "Deer",
+        "name": "Muzzleloader deer season",
+        "start": "2026-11-30",
+        "end": "2026-12-09",
+        "note": ""
+      },
+      {
+        "id": "antlerless",
+        "group": "Deer",
+        "name": "Four-day antlerless-only deer hunt",
+        "start": "2026-12-10",
+        "end": "2026-12-13",
+        "note": ""
+      },
+      {
+        "id": "holiday",
+        "group": "Deer",
+        "name": "Antlerless-only holiday deer hunt",
+        "start": "2026-12-24",
+        "end": "2027-01-01",
+        "note": "Select farmland-zone counties only, so check the DNR list for your county."
+      },
+      {
+        "id": "bear",
+        "group": "Bear",
+        "name": "Black bear season",
+        "start": "2026-09-09",
+        "end": "2026-10-13",
+        "note": "Dates and dog use depend on the bear zone. Hunters need a license won by drawing."
+      },
+      {
+        "id": "turkey-fall",
+        "group": "Turkey",
+        "name": "Fall turkey",
+        "start": "2026-09-12",
+        "end": "2027-01-03",
+        "note": "Statewide."
+      },
+      {
+        "id": "turkey-youth",
+        "group": "Turkey",
+        "name": "Spring turkey, youth hunt",
+        "start": "2027-04-11",
+        "end": "2027-04-12",
+        "note": ""
+      },
+      {
+        "id": "turkey-spring",
+        "group": "Turkey",
+        "name": "Spring turkey",
+        "start": "2027-04-15",
+        "end": "2027-05-26",
+        "note": "Six one-week periods (A to F). Hunters are assigned one by drawing."
+      },
+      {
+        "id": "grouse-a",
+        "group": "Small game",
+        "name": "Ruffed grouse, Zone A",
+        "start": "2026-09-12",
+        "end": "2027-01-03",
+        "note": "Check the DNR zone map for your spot."
+      },
+      {
+        "id": "grouse-b",
+        "group": "Small game",
+        "name": "Ruffed grouse, Zone B",
+        "start": "2026-10-17",
+        "end": "2026-12-08",
+        "note": "Check the DNR zone map for your spot."
+      },
+      {
+        "id": "rabbit",
+        "group": "Small game",
+        "name": "Cottontail rabbit, northern zone",
+        "start": "2026-09-12",
+        "end": "2027-02-28",
+        "note": ""
+      },
+      {
+        "id": "squirrel",
+        "group": "Small game",
+        "name": "Gray and fox squirrel",
+        "start": "2026-09-12",
+        "end": "2027-02-28",
+        "note": ""
+      },
+      {
+        "id": "woodcock",
+        "group": "Birds",
+        "name": "Woodcock",
+        "start": "2026-09-19",
+        "end": "2026-11-02",
+        "note": ""
+      },
+      {
+        "id": "goose",
+        "group": "Birds",
+        "name": "Canada goose, northern zone",
+        "start": "2026-09-16",
+        "end": "2026-12-16",
+        "note": ""
+      },
+      {
+        "id": "duck",
+        "group": "Birds",
+        "name": "Duck, northern zone",
+        "start": "2026-09-26",
+        "end": "2026-11-24",
+        "note": ""
+      },
+      {
+        "id": "crow",
+        "group": "Birds",
+        "name": "Crow",
+        "start": "2026-11-21",
+        "end": "2027-03-24",
+        "note": ""
+      },
+      {
+        "id": "fox",
+        "group": "Furbearers",
+        "name": "Fox, hunting and trapping",
+        "start": "2026-10-17",
+        "end": "2027-02-15",
+        "note": ""
+      },
+      {
+        "id": "coyote-trap",
+        "group": "Furbearers",
+        "name": "Coyote trapping",
+        "start": "2026-10-17",
+        "end": "2027-02-15",
+        "note": "Coyotes can be hunted year-round."
+      },
+      {
+        "id": "raccoon",
+        "group": "Furbearers",
+        "name": "Raccoon, hunting and trapping",
+        "start": "2026-10-17",
+        "end": "2027-02-15",
+        "note": "Nonresidents start Oct 31."
+      },
+      {
+        "id": "bobcat1",
+        "group": "Furbearers",
+        "name": "Bobcat, period 1",
+        "start": "2026-10-17",
+        "end": "2026-12-25",
+        "note": "Permit by application only."
+      },
+      {
+        "id": "bobcat2",
+        "group": "Furbearers",
+        "name": "Bobcat, period 2",
+        "start": "2026-12-26",
+        "end": "2027-01-31",
+        "note": "Permit by application only."
+      }
+    ],
+    "safety": [
+      "Wear blaze orange or other bright colors in the woods from fall into winter, especially during the November gun deer season.",
+      "Dawn and dusk are when most hunters are moving. Opening weekends are the busiest.",
+      "Keep dogs leashed or close in fall and winter, and put a bright vest on them. Trapping is open from mid-October through February.",
+      "Hunters can be on public forest land and on private land, so don't assume a quiet stretch of woods is empty.",
+      "Hear a shot or see a blind? Make yourself known by talking, whistling or calling out instead of sneaking by."
+    ]
   }
 }

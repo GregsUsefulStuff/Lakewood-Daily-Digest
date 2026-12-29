@@ -96,6 +96,7 @@ a.btn{display:inline-block;margin-top:12px;padding:8px 14px;border-radius:999px;
 .pinfo{flex:1;min-width:0}.pt{font-size:13px;color:var(--moon);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .pbar{height:4px;border-radius:4px;background:rgba(243,234,211,.15);margin:7px 0 5px;overflow:hidden}.pbar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--rose))}
 .ps{font-size:11.5px;color:var(--muted);display:flex;justify-content:space-between}
+.hseason{padding:9px 0;border-top:1px solid var(--line)}.hseason:first-of-type{border-top:0}.hseason b{font:600 18px/1.2 var(--serif)}.hseason .m{font-size:12.5px;color:var(--muted)}.hseason .tag{float:right;font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:var(--gold)}
 /* season */
 ul.plain{margin:6px 0 0;padding-left:18px;color:var(--moon);font-size:14.5px}ul.plain li{margin:4px 0}
 .foot{margin:26px 24px 0;text-align:center;font-size:12px;color:var(--muted)}
@@ -186,6 +187,16 @@ function fishCard(){const f=DATA.fishing;if(!f)return'';
  else rank=`<div class="note">Water is estimated near freezing, so the open-water species ranking is skipped.</div>`;
  const lakes=f.lakes.map(l=>{const sp=l.shares?Object.entries(l.shares).map(([k,v])=>`${k} ${v}%`).join(', '):'not loaded yet';return `<div class="lake"><div class="h">${esc(l.name)}<span>${l.acres} ac · ${l.max_depth_ft} ft</span></div><p><b>Access:</b> ${esc(l.access)}</p><p><b>Fish (share of DNR survey catch):</b> ${esc(sp)}</p><p>${esc(l.notes)} <i>${esc(l.survey)}.</i></p></div>`}).join('');
  return `<section class="card ${f.stale?'stale':''}"><div class="kicker">On the water</div><h2>Fishing: ${top.label.toLowerCase()} today</h2><div class="sub">${top.score}/100 from weather alone. Estimated water ${f.water_est_f}°F (a guess from air temperature). Almanac moon rating: ${esc(f.moon_rating)}, which is folklore.</div>${ice}<div class="fdays">${days}</div>${hz}<div class="note">Why today scored this way:</div>${why}${rank}<hr><div class="kicker">Public-access lakes nearby</div>${lakes}<div class="soft"><b>Read this.</b> The scores are a rule-of-thumb tally of weather, not a catch forecast. Fish mixes come from Wisconsin DNR surveys that may be years old. Binder Lake has no public data, so it isn't scored. Check current DNR regulations. Ice thickness is never estimated here: check it yourself, and carry picks and a flotation device.</div></section>`}
+function huntCard(){const x=DATA.hunting;if(!x)return'';
+ const fd=d=>new Date(d+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric'});
+ const rng=s=>fd(s.start)+' – '+fd(s.end);
+ const open=x.open_now.map(s=>`<div class="hseason"><span class="tag">${s.days_left===0?'last day':s.days_left+' day'+(s.days_left===1?'':'s')+' left'}</span><b>${esc(s.name)}</b><div class="m">${rng(s)}${s.note?' · '+esc(s.note):''}</div></div>`).join('');
+ const soon=x.coming.map(s=>`<div class="hseason"><span class="tag">in ${s.days_until} days</span><b>${esc(s.name)}</b><div class="m">${rng(s)}${s.note?' · '+esc(s.note):''}</div></div>`).join('');
+ return `<section class="card ${x.stale?'stale':''}"><div class="kicker">Out in the woods</div><h2>Hunting seasons</h2><div class="sub">Not for hunting, just for knowing who else may be in the woods. Dates are for the ${esc(x.label)} season.</div>${x.outdated?'<div class="warnbox"><b>These dates are out of date.</b> The season table needs updating for the new year.</div>':''}
+ <div class="kicker" style="margin:14px 0 0">Open right now</div>${open||'<div class="sub" style="margin-top:6px">Nothing on the list is open today.</div>'}
+ <div class="kicker" style="margin:16px 0 0">Coming up</div>${soon||'<div class="sub" style="margin-top:6px">Nothing in the next few months.</div>'}
+ <hr><div class="kicker">Heads-up in the woods</div><ul class="plain">${x.safety.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>
+ <div class="soft">Dates come from the Wisconsin DNR and can change. Many seasons depend on zone or a drawing, so check the <a href="${x.link}" target="_blank" rel="noopener">DNR season dates</a> before relying on any single date.</div></section>`}
 let SPORT_TAB=0;
 function gameLine(g){if(!g)return'<span>—</span>';
  const vs=g.home?'vs':'at';const when=T(g.date,{weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});
@@ -285,7 +296,7 @@ function hero(){const p=DATA.place;const hr=+new Date().toLocaleString('en-US',{
  $('stars').innerHTML=st}
 let SONG_READY=false;
 function render(){const a=$('app');const keep=$('song');a.innerHTML='';
- const parts=[songCard(),weatherCard(),skyCard(),fishCard(),wildCard(),sportsCard(),seasonCard()];
+ const parts=[songCard(),weatherCard(),skyCard(),fishCard(),wildCard(),huntCard(),sportsCard(),seasonCard()];
  const frag=document.createElement('div');frag.innerHTML=parts.join('');
  while(frag.firstChild)a.appendChild(frag.firstChild);
  if(keep){const fresh=$('song');if(fresh)fresh.replaceWith(keep)}

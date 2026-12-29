@@ -526,6 +526,29 @@ def build_season(place, cfg, now_local):
     return out
 
 
+# ================================================================= hunting
+def build_hunting(cfg, today):
+    h = cfg.get("hunting")
+    if not h:
+        return None
+    d0 = dt.date.fromisoformat(today)
+    open_now, soon = [], []
+    for s in h["seasons"]:
+        a, b = dt.date.fromisoformat(s["start"]), dt.date.fromisoformat(s["end"])
+        row = {"name": s["name"], "group": s["group"], "start": s["start"], "end": s["end"], "note": s.get("note", "")}
+        if a <= d0 <= b:
+            row["days_left"] = (b - d0).days
+            open_now.append(row)
+        elif 0 < (a - d0).days <= 150:
+            row["days_until"] = (a - d0).days
+            soon.append(row)
+    open_now.sort(key=lambda r: (r["days_left"], r["name"]))
+    soon.sort(key=lambda r: r["days_until"])
+    last_end = max(dt.date.fromisoformat(s["end"]) for s in h["seasons"])
+    return {"label": h["label"], "link": h["link"], "open_now": open_now, "coming": soon[:8],
+            "safety": h.get("safety", []), "outdated": d0 > last_end}
+
+
 # =================================================================== main
 def main():
     cfg = load(ROOT / "config.json", None)
@@ -571,6 +594,7 @@ def main():
         out["fishing"] = prev["fishing"]
         out["fishing"]["stale"] = True
     section("season", lambda: build_season(place, cfg, now_local))
+    section("hunting", lambda: build_hunting(cfg, today))
     section("wildlife", lambda: wildlife.build_wildlife(cfg, STATE))
     cache = load(STATE / "espn_teams.json", {})
     section("sports", lambda: build_sports(cfg, cache, now_utc))
