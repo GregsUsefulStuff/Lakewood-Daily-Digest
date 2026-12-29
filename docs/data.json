@@ -1,1 +1,1609 @@
-{}
+{
+ "generated": "2026-12-29T13:57:30+00:00",
+ "today": "2026-12-29",
+ "place": {
+  "name": "Lakewood, WI",
+  "short": "Lakewood",
+  "lat": 45.3008,
+  "lng": -88.5233,
+  "tz": "America/Chicago",
+  "greeting_name": "Pat"
+ },
+ "errors": [],
+ "sun": {
+  "today": {
+   "date": "2026-12-29",
+   "sunrise": "07:33",
+   "sunset": "16:19",
+   "daylight_s": 31569
+  },
+  "tomorrow": {
+   "date": "2026-12-30",
+   "sunrise": "07:33",
+   "sunset": "16:20",
+   "daylight_s": 31610
+  },
+  "delta_s": 36
+ },
+ "weather": {
+  "now": {
+   "temp": 26,
+   "feels": 21,
+   "humidity": 97,
+   "code": 45,
+   "wind": 2,
+   "gust": 6,
+   "wind_dir": 41,
+   "cloud": 100,
+   "pressure_hpa": 1022.9,
+   "pressure_inhg": 30.21,
+   "pressure_trend": "steady",
+   "pressure_change_3h_hpa": -0.7
+  },
+  "next_hours": [
+   {
+    "time": "2026-12-29T07:00",
+    "temp": 26,
+    "pop": 0,
+    "code": 45,
+    "wind": 2
+   },
+   {
+    "time": "2026-12-29T08:00",
+    "temp": 26,
+    "pop": 0,
+    "code": 45,
+    "wind": 2
+   },
+   {
+    "time": "2026-12-29T09:00",
+    "temp": 27,
+    "pop": 0,
+    "code": 45,
+    "wind": 2
+   },
+   {
+    "time": "2026-12-29T10:00",
+    "temp": 28,
+    "pop": 0,
+    "code": 45,
+    "wind": 3
+   },
+   {
+    "time": "2026-12-29T11:00",
+    "temp": 28,
+    "pop": 0,
+    "code": 45,
+    "wind": 2
+   },
+   {
+    "time": "2026-12-29T12:00",
+    "temp": 29,
+    "pop": 0,
+    "code": 3,
+    "wind": 1
+   },
+   {
+    "time": "2026-12-29T13:00",
+    "temp": 29,
+    "pop": 0,
+    "code": 3,
+    "wind": 1
+   },
+   {
+    "time": "2026-12-29T14:00",
+    "temp": 30,
+    "pop": 0,
+    "code": 3,
+    "wind": 2
+   },
+   {
+    "time": "2026-12-29T15:00",
+    "temp": 30,
+    "pop": 0,
+    "code": 3,
+    "wind": 1
+   },
+   {
+    "time": "2026-12-29T16:00",
+    "temp": 29,
+    "pop": 0,
+    "code": 3,
+    "wind": 2
+   },
+   {
+    "time": "2026-12-29T17:00",
+    "temp": 29,
+    "pop": 0,
+    "code": 3,
+    "wind": 2
+   },
+   {
+    "time": "2026-12-29T18:00",
+    "temp": 28,
+    "pop": 0,
+    "code": 3,
+    "wind": 1
+   },
+   {
+    "time": "2026-12-29T19:00",
+    "temp": 28,
+    "pop": 0,
+    "code": 3,
+    "wind": 2
+   },
+   {
+    "time": "2026-12-29T20:00",
+    "temp": 28,
+    "pop": 0,
+    "code": 3,
+    "wind": 3
+   },
+   {
+    "time": "2026-12-29T21:00",
+    "temp": 27,
+    "pop": 0,
+    "code": 45,
+    "wind": 3
+   },
+   {
+    "time": "2026-12-29T22:00",
+    "temp": 26,
+    "pop": 0,
+    "code": 45,
+    "wind": 3
+   },
+   {
+    "time": "2026-12-29T23:00",
+    "temp": 26,
+    "pop": 1,
+    "code": 45,
+    "wind": 3
+   },
+   {
+    "time": "2026-12-30T00:00",
+    "temp": 26,
+    "pop": 0,
+    "code": 45,
+    "wind": 4
+   },
+   {
+    "time": "2026-12-30T01:00",
+    "temp": 26,
+    "pop": 1,
+    "code": 45,
+    "wind": 4
+   },
+   {
+    "time": "2026-12-30T02:00",
+    "temp": 26,
+    "pop": 1,
+    "code": 3,
+    "wind": 3
+   },
+   {
+    "time": "2026-12-30T03:00",
+    "temp": 25,
+    "pop": 1,
+    "code": 3,
+    "wind": 4
+   },
+   {
+    "time": "2026-12-30T04:00",
+    "temp": 24,
+    "pop": 1,
+    "code": 45,
+    "wind": 4
+   },
+   {
+    "time": "2026-12-30T05:00",
+    "temp": 24,
+    "pop": 0,
+    "code": 45,
+    "wind": 3
+   },
+   {
+    "time": "2026-12-30T06:00",
+    "temp": 24,
+    "pop": 0,
+    "code": 45,
+    "wind": 3
+   }
+  ],
+  "days": [
+   {
+    "date": "2026-12-29",
+    "code": 45,
+    "hi": 30,
+    "lo": 23,
+    "precip": 0.0,
+    "snow": 0.0,
+    "wind": 6,
+    "gust": 6,
+    "pop": 1
+   },
+   {
+    "date": "2026-12-30",
+    "code": 45,
+    "hi": 30,
+    "lo": 24,
+    "precip": 0.0,
+    "snow": 0.0,
+    "wind": 5,
+    "gust": 10,
+    "pop": 1
+   },
+   {
+    "date": "2026-12-31",
+    "code": 71,
+    "hi": 33,
+    "lo": 26,
+    "precip": 0.016,
+    "snow": 0.083,
+    "wind": 6,
+    "gust": 12,
+    "pop": 88
+   },
+   {
+    "date": "2027-01-01",
+    "code": 3,
+    "hi": 33,
+    "lo": 29,
+    "precip": 0.0,
+    "snow": 0.0,
+    "wind": 4,
+    "gust": 10,
+    "pop": 4
+   },
+   {
+    "date": "2027-01-02",
+    "code": 3,
+    "hi": 34,
+    "lo": 29,
+    "precip": 0.0,
+    "snow": 0.0,
+    "wind": 9,
+    "gust": 19,
+    "pop": 3
+   },
+   {
+    "date": "2027-01-03",
+    "code": 3,
+    "hi": 34,
+    "lo": 29,
+    "precip": 0.0,
+    "snow": 0.0,
+    "wind": 9,
+    "gust": 25,
+    "pop": 8
+   },
+   {
+    "date": "2027-01-04",
+    "code": 3,
+    "hi": 34,
+    "lo": 29,
+    "precip": 0.0,
+    "snow": 0.0,
+    "wind": 13,
+    "gust": 29,
+    "pop": 41
+   }
+  ]
+ },
+ "moon": {
+  "phase": "Waning gibbous",
+  "illumination": 63,
+  "age_days": 20.5,
+  "waxing": false,
+  "frac": 0.696,
+  "rise": "2026-12-30T05:36+00:00",
+  "set": "2026-12-29T16:54+00:00",
+  "next_new": "2027-01-07T20:24+00:00",
+  "next_full": "2027-01-22T12:17+00:00",
+  "next_first_quarter": "2027-01-15T20:34+00:00",
+  "next_last_quarter": "2026-12-30T18:59+00:00",
+  "almanac_rating": "Fair",
+  "source": "ephem"
+ },
+ "fishing": {
+  "water_est_f": 33.0,
+  "ice": "likely",
+  "species_now": [],
+  "days": [
+   {
+    "date": "2026-12-29",
+    "score": 76,
+    "label": "Great",
+    "factors": [
+     {
+      "name": "Wind",
+      "delta": 10,
+      "text": "Light wind (up to 6 mph)"
+     },
+     {
+      "name": "Precip",
+      "delta": 5,
+      "text": "Dry day"
+     },
+     {
+      "name": "Light",
+      "delta": 6,
+      "text": "Overcast, so fish feel safer in shallower water"
+     },
+     {
+      "name": "Temp trend",
+      "delta": 3,
+      "text": "Stable temperatures"
+     },
+     {
+      "name": "Pressure",
+      "delta": 2,
+      "text": "Steady pressure"
+     }
+    ],
+    "hazard": null
+   },
+   {
+    "date": "2026-12-30",
+    "score": 79,
+    "label": "Great",
+    "factors": [
+     {
+      "name": "Wind",
+      "delta": 10,
+      "text": "Light wind (up to 5 mph)"
+     },
+     {
+      "name": "Precip",
+      "delta": 5,
+      "text": "Dry day"
+     },
+     {
+      "name": "Light",
+      "delta": 6,
+      "text": "Overcast, so fish feel safer in shallower water"
+     },
+     {
+      "name": "Temp trend",
+      "delta": 3,
+      "text": "Stable temperatures"
+     },
+     {
+      "name": "Pressure",
+      "delta": 5,
+      "text": "Slowly falling pressure (folklore favorite)"
+     }
+    ],
+    "hazard": null
+   },
+   {
+    "date": "2026-12-31",
+    "score": 79,
+    "label": "Great",
+    "factors": [
+     {
+      "name": "Wind",
+      "delta": 10,
+      "text": "Light wind (up to 6 mph)"
+     },
+     {
+      "name": "Precip",
+      "delta": 2,
+      "text": "Just a little precipitation"
+     },
+     {
+      "name": "Light",
+      "delta": 6,
+      "text": "Overcast, so fish feel safer in shallower water"
+     },
+     {
+      "name": "Temp trend",
+      "delta": 6,
+      "text": "Warming up"
+     },
+     {
+      "name": "Pressure",
+      "delta": 5,
+      "text": "Slowly falling pressure (folklore favorite)"
+     }
+    ],
+    "hazard": null
+   },
+   {
+    "date": "2027-01-01",
+    "score": 79,
+    "label": "Great",
+    "factors": [
+     {
+      "name": "Wind",
+      "delta": 10,
+      "text": "Light wind (up to 4 mph)"
+     },
+     {
+      "name": "Precip",
+      "delta": 5,
+      "text": "Dry day"
+     },
+     {
+      "name": "Light",
+      "delta": 6,
+      "text": "Overcast, so fish feel safer in shallower water"
+     },
+     {
+      "name": "Temp trend",
+      "delta": 6,
+      "text": "Warming up"
+     },
+     {
+      "name": "Pressure",
+      "delta": 2,
+      "text": "Steady pressure"
+     }
+    ],
+    "hazard": null
+   },
+   {
+    "date": "2027-01-02",
+    "score": 71,
+    "label": "Good",
+    "factors": [
+     {
+      "name": "Wind",
+      "delta": 10,
+      "text": "Light wind (up to 9 mph)"
+     },
+     {
+      "name": "Precip",
+      "delta": 5,
+      "text": "Dry day"
+     },
+     {
+      "name": "Light",
+      "delta": 1,
+      "text": "Partly cloudy"
+     },
+     {
+      "name": "Temp trend",
+      "delta": 3,
+      "text": "Stable temperatures"
+     },
+     {
+      "name": "Pressure",
+      "delta": 2,
+      "text": "Steady pressure"
+     }
+    ],
+    "hazard": null
+   },
+   {
+    "date": "2027-01-03",
+    "score": 79,
+    "label": "Great",
+    "factors": [
+     {
+      "name": "Wind",
+      "delta": 10,
+      "text": "Light wind (up to 9 mph)"
+     },
+     {
+      "name": "Precip",
+      "delta": 5,
+      "text": "Dry day"
+     },
+     {
+      "name": "Light",
+      "delta": 6,
+      "text": "Overcast, so fish feel safer in shallower water"
+     },
+     {
+      "name": "Temp trend",
+      "delta": 3,
+      "text": "Stable temperatures"
+     },
+     {
+      "name": "Pressure",
+      "delta": 5,
+      "text": "Slowly falling pressure (folklore favorite)"
+     }
+    ],
+    "hazard": null
+   },
+   {
+    "date": "2027-01-04",
+    "score": 70,
+    "label": "Good",
+    "factors": [
+     {
+      "name": "Wind",
+      "delta": 4,
+      "text": "Moderate wind (up to 13 mph)"
+     },
+     {
+      "name": "Precip",
+      "delta": 5,
+      "text": "Dry day"
+     },
+     {
+      "name": "Light",
+      "delta": 6,
+      "text": "Overcast, so fish feel safer in shallower water"
+     },
+     {
+      "name": "Temp trend",
+      "delta": 3,
+      "text": "Stable temperatures"
+     },
+     {
+      "name": "Pressure",
+      "delta": 2,
+      "text": "Steady pressure"
+     }
+    ],
+    "hazard": null
+   }
+  ],
+  "ranking": [
+   {
+    "id": "wheeler",
+    "name": "Wheeler Lake",
+    "score": 11.8,
+    "species": [],
+    "fits": {
+     "walleye": 0.25,
+     "largemouth bass": 0.05,
+     "rock bass": 0.05,
+     "northern pike": 0.25,
+     "bluegill": 0.05
+    }
+   },
+   {
+    "id": "boot",
+    "name": "Boot Lake",
+    "score": 10.3,
+    "species": [],
+    "fits": {
+     "rock bass": 0.05,
+     "walleye": 0.25,
+     "largemouth bass": 0.05,
+     "yellow perch": 0.25,
+     "bluegill": 0.05,
+     "smallmouth bass": 0.05,
+     "northern pike": 0.25
+    }
+   },
+   {
+    "id": "paya",
+    "name": "Paya Lake",
+    "score": 3.2,
+    "species": [],
+    "fits": {
+     "rock bass": 0.05,
+     "largemouth bass": 0.05,
+     "smallmouth bass": 0.05,
+     "bluegill": 0.05
+    }
+   }
+  ],
+  "lakes": [
+   {
+    "id": "wheeler",
+    "name": "Wheeler Lake",
+    "acres": 293,
+    "max_depth_ft": 35,
+    "access": "One public boat landing (Town of Lakewood, Wheeler Lake Lane)",
+    "survey": "DNR comprehensive survey, 2022",
+    "shares": {
+     "walleye": 29,
+     "largemouth bass": 17,
+     "rock bass": 16,
+     "northern pike": 10,
+     "bluegill": 8
+    },
+    "notes": "Walleye stocked 2014-2021; 12 species total. Walleye: 18-inch minimum, 3 per day. Panfish: 10 per day. Largemouth: no minimum, 5 per day."
+   },
+   {
+    "id": "boot",
+    "name": "Boot Lake",
+    "acres": 235,
+    "max_depth_ft": 38,
+    "access": "USFS boat landing, beach and a 36-site campground",
+    "survey": "DNR comprehensive survey, 2024",
+    "shares": {
+     "rock bass": 40,
+     "walleye": 17,
+     "largemouth bass": 15,
+     "yellow perch": 7,
+     "bluegill": 7,
+     "smallmouth bass": 4,
+     "northern pike": 4
+    },
+    "notes": "Walleye stocked every other year since 2013. DNR no longer stocks musky here because they underperformed."
+   },
+   {
+    "id": "paya",
+    "name": "Paya Lake",
+    "acres": 121,
+    "max_depth_ft": 40,
+    "access": "One public boat landing, limited parking",
+    "survey": "DNR bass and panfish survey, 2023",
+    "shares": {
+     "rock bass": 28,
+     "largemouth bass": 16,
+     "smallmouth bass": 11,
+     "bluegill": 10
+    },
+    "notes": "DNR reports bass doing very well and bluegill declining sharply. Smallmouth: 14-inch minimum. Largemouth have a protected slot (check current regs). Bass bag 5, panfish 10."
+   },
+   {
+    "id": "archibald",
+    "name": "Archibald Lake",
+    "acres": 392,
+    "max_depth_ft": 50,
+    "access": "Public boat landing",
+    "survey": "Species details not loaded yet (DNR creel survey 2011-12 exists)",
+    "shares": null,
+    "notes": "Not included in the lake ranking until its survey data is added."
+   }
+  ],
+  "moon_rating": "Fair",
+  "sunrise": "07:33",
+  "sunset": "16:19"
+ },
+ "season": {
+  "month": 12,
+  "watch": [
+   "First ice forms on small lakes, and it is not safe by default",
+   "Winter birds at feeders: chickadees, nuthatches, redpolls some years",
+   "Longest nights of the year around the 21st"
+  ],
+  "birds": [
+   "Winter feeder birds: chickadees, nuthatches, downy and hairy woodpeckers, blue jays",
+   "Bald eagles hunt on open water and along rivers",
+   "Christmas Bird Count season: local counts run from mid-December to early January",
+   "Watch for pine grosbeaks, redpolls and crossbills in the pines in some winters"
+  ],
+  "links": {
+   "spring_map": "https://www.usanpn.org/data/maps/spring",
+   "fall_color": "https://www.travelwisconsin.com/fall-color-report"
+  }
+ },
+ "hunting": {
+  "label": "2026-27",
+  "link": "https://dnr.wisconsin.gov/topic/hunt/dates",
+  "open_now": [
+   {
+    "name": "Antlerless-only holiday deer hunt",
+    "group": "Deer",
+    "start": "2026-12-24",
+    "end": "2027-01-01",
+    "note": "Select farmland-zone counties only, so check the DNR list for your county.",
+    "days_left": 3
+   },
+   {
+    "name": "Archery and crossbow deer",
+    "group": "Deer",
+    "start": "2026-09-12",
+    "end": "2027-01-03",
+    "note": "Statewide. Runs to Jan 31 in a few metro and farmland counties.",
+    "days_left": 5
+   },
+   {
+    "name": "Fall turkey",
+    "group": "Turkey",
+    "start": "2026-09-12",
+    "end": "2027-01-03",
+    "note": "Statewide.",
+    "days_left": 5
+   },
+   {
+    "name": "Ruffed grouse, Zone A",
+    "group": "Small game",
+    "start": "2026-09-12",
+    "end": "2027-01-03",
+    "note": "Check the DNR zone map for your spot.",
+    "days_left": 5
+   },
+   {
+    "name": "Bobcat, period 2",
+    "group": "Furbearers",
+    "start": "2026-12-26",
+    "end": "2027-01-31",
+    "note": "Permit by application only.",
+    "days_left": 33
+   },
+   {
+    "name": "Coyote trapping",
+    "group": "Furbearers",
+    "start": "2026-10-17",
+    "end": "2027-02-15",
+    "note": "Coyotes can be hunted year-round.",
+    "days_left": 48
+   },
+   {
+    "name": "Fox, hunting and trapping",
+    "group": "Furbearers",
+    "start": "2026-10-17",
+    "end": "2027-02-15",
+    "note": "",
+    "days_left": 48
+   },
+   {
+    "name": "Raccoon, hunting and trapping",
+    "group": "Furbearers",
+    "start": "2026-10-17",
+    "end": "2027-02-15",
+    "note": "Nonresidents start Oct 31.",
+    "days_left": 48
+   },
+   {
+    "name": "Cottontail rabbit, northern zone",
+    "group": "Small game",
+    "start": "2026-09-12",
+    "end": "2027-02-28",
+    "note": "",
+    "days_left": 61
+   },
+   {
+    "name": "Gray and fox squirrel",
+    "group": "Small game",
+    "start": "2026-09-12",
+    "end": "2027-02-28",
+    "note": "",
+    "days_left": 61
+   },
+   {
+    "name": "Crow",
+    "group": "Birds",
+    "start": "2026-11-21",
+    "end": "2027-03-24",
+    "note": "",
+    "days_left": 85
+   }
+  ],
+  "coming": [
+   {
+    "name": "Spring turkey, youth hunt",
+    "group": "Turkey",
+    "start": "2027-04-11",
+    "end": "2027-04-12",
+    "note": "",
+    "days_until": 103
+   },
+   {
+    "name": "Spring turkey",
+    "group": "Turkey",
+    "start": "2027-04-15",
+    "end": "2027-05-26",
+    "note": "Six one-week periods (A to F). Hunters are assigned one by drawing.",
+    "days_until": 107
+   }
+  ],
+  "safety": [
+   "Wear blaze orange or other bright colors in the woods from fall into winter, especially during the November gun deer season.",
+   "Dawn and dusk are when most hunters are moving. Opening weekends are the busiest.",
+   "Keep dogs leashed or close in fall and winter, and put a bright vest on them. Trapping is open from mid-October through February.",
+   "Hunters can be on public forest land and on private land, so don't assume a quiet stretch of woods is empty.",
+   "Hear a shot or see a blind? Make yourself known by talking, whistling or calling out instead of sneaking by."
+  ],
+  "outdated": false
+ },
+ "wildlife": {
+  "radius_miles": 20,
+  "groups": [
+   {
+    "id": "birds",
+    "label": "Birds",
+    "emoji": "🐦",
+    "window_days": 14,
+    "species": [
+     {
+      "sci": "Haliaeetus leucocephalus",
+      "common": "Bald Eagle",
+      "photo": null,
+      "last": "2026-12-28",
+      "n": 1,
+      "max": 2,
+      "place": "Peshtigo River State Forest, Crivitz US-WI 45.26428, -88.12959",
+      "notable": false,
+      "src": [
+       "eBird"
+      ],
+      "unconfirmed": false
+     },
+     {
+      "sci": "Dryocopus pileatus",
+      "common": "Pileated Woodpecker",
+      "photo": null,
+      "last": "2026-12-28",
+      "n": 1,
+      "max": 1,
+      "place": "Peshtigo River State Forest, Crivitz US-WI 45.26428, -88.12959",
+      "notable": false,
+      "src": [
+       "eBird"
+      ],
+      "unconfirmed": false
+     },
+     {
+      "sci": "Melanerpes carolinus",
+      "common": "Red-bellied Woodpecker",
+      "photo": null,
+      "last": "2026-12-27",
+      "n": 1,
+      "max": 1,
+      "place": "YMCA Camp U-Nah-Li-Ya",
+      "notable": false,
+      "src": [
+       "eBird"
+      ],
+      "unconfirmed": false
+     },
+     {
+      "sci": "Dryobates pubescens",
+      "common": "Downy Woodpecker",
+      "photo": null,
+      "last": "2026-12-27",
+      "n": 1,
+      "max": 1,
+      "place": "YMCA Camp U-Nah-Li-Ya",
+      "notable": false,
+      "src": [
+       "eBird"
+      ],
+      "unconfirmed": false
+     },
+     {
+      "sci": "Colaptes auratus",
+      "common": "Northern Flicker",
+      "photo": null,
+      "last": "2026-12-27",
+      "n": 1,
+      "max": 1,
+      "place": "YMCA Camp U-Nah-Li-Ya",
+      "notable": false,
+      "src": [
+       "eBird"
+      ],
+      "unconfirmed": false
+     },
+     {
+      "sci": "Cyanocitta cristata",
+      "common": "Blue Jay",
+      "photo": null,
+      "last": "2026-12-27",
+      "n": 1,
+      "max": 2,
+      "place": "YMCA Camp U-Nah-Li-Ya",
+      "notable": false,
+      "src": [
+       "eBird"
+      ],
+      "unconfirmed": false
+     },
+     {
+      "sci": "Corvus brachyrhynchos",
+      "common": "American Crow",
+      "photo": null,
+      "last": "2026-12-27",
+      "n": 1,
+      "max": 4,
+      "place": "YMCA Camp U-Nah-Li-Ya",
+      "notable": false,
+      "src": [
+       "eBird"
+      ],
+      "unconfirmed": false
+     },
+     {
+      "sci": "Poecile atricapillus",
+      "common": "Black-capped Chickadee",
+      "photo": null,
+      "last": "2026-12-27",
+      "n": 1,
+      "max": 2,
+      "place": "YMCA Camp U-Nah-Li-Ya",
+      "notable": false,
+      "src": [
+       "eBird"
+      ],
+      "unconfirmed": false
+     },
+     {
+      "sci": "Sitta canadensis",
+      "common": "Red-breasted Nuthatch",
+      "photo": null,
+      "last": "2026-12-27",
+      "n": 1,
+      "max": 2,
+      "place": "YMCA Camp U-Nah-Li-Ya",
+      "notable": false,
+      "src": [
+       "eBird"
+      ],
+      "unconfirmed": false
+     },
+     {
+      "sci": "Certhia americana",
+      "common": "Brown Creeper",
+      "photo": null,
+      "last": "2026-12-27",
+      "n": 1,
+      "max": 1,
+      "place": "YMCA Camp U-Nah-Li-Ya",
+      "notable": false,
+      "src": [
+       "eBird"
+      ],
+      "unconfirmed": false
+     },
+     {
+      "sci": "Spinus pinus",
+      "common": "Pine Siskin",
+      "photo": null,
+      "last": "2026-12-27",
+      "n": 1,
+      "max": 2,
+      "place": "YMCA Camp U-Nah-Li-Ya",
+      "notable": false,
+      "src": [
+       "eBird"
+      ],
+      "unconfirmed": false
+     },
+     {
+      "sci": "Buteo lagopus",
+      "common": "Rough-legged Hawk",
+      "photo": null,
+      "last": "2026-12-27",
+      "n": 1,
+      "max": 1,
+      "place": "Freedom Corners Pond & Mile St./Range Line Rd. Farm Fields",
+      "notable": false,
+      "src": [
+       "eBird"
+      ],
+      "unconfirmed": false
+     },
+     {
+      "sci": "Columba livia",
+      "common": "Rock Pigeon",
+      "photo": null,
+      "last": "2026-12-27",
+      "n": 1,
+      "max": 13,
+      "place": "Freedom Corners Pond & Mile St./Range Line Rd. Farm Fields",
+      "notable": false,
+      "src": [
+       "eBird"
+      ],
+      "unconfirmed": false
+     },
+     {
+      "sci": "Zenaida macroura",
+      "common": "Mourning Dove",
+      "photo": null,
+      "last": "2026-12-27",
+      "n": 1,
+      "max": 3,
+      "place": "Freedom Corners Pond & Mile St./Range Line Rd. Farm Fields",
+      "notable": false,
+      "src": [
+       "eBird"
+      ],
+      "unconfirmed": false
+     },
+     {
+      "sci": "Corvus corax",
+      "common": "Common Raven",
+      "photo": null,
+      "last": "2026-12-27",
+      "n": 1,
+      "max": 1,
+      "place": "Freedom Corners Pond & Mile St./Range Line Rd. Farm Fields",
+      "notable": false,
+      "src": [
+       "eBird"
+      ],
+      "unconfirmed": false
+     },
+     {
+      "sci": "Sturnus vulgaris",
+      "common": "European Starling",
+      "photo": null,
+      "last": "2026-12-27",
+      "n": 1,
+      "max": 15,
+      "place": "Freedom Corners Pond & Mile St./Range Line Rd. Farm Fields",
+      "notable": false,
+      "src": [
+       "eBird"
+      ],
+      "unconfirmed": false
+     },
+     {
+      "sci": "Junco hyemalis",
+      "common": "Dark-eyed Junco",
+      "photo": null,
+      "last": "2026-12-27",
+      "n": 1,
+      "max": 9,
+      "place": "Freedom Corners Pond & Mile St./Range Line Rd. Farm Fields",
+      "notable": false,
+      "src": [
+       "eBird"
+      ],
+      "unconfirmed": false
+     },
+     {
+      "sci": "Leuconotopicus villosus",
+      "common": "Hairy Woodpecker",
+      "photo": null,
+      "last": "2026-12-27",
+      "n": 1,
+      "max": 2,
+      "place": "000-Cottage Yard (Forest Co)",
+      "notable": false,
+      "src": [
+       "eBird"
+      ],
+      "unconfirmed": false
+     },
+     {
+      "sci": "Sitta carolinensis",
+      "common": "White-breasted Nuthatch",
+      "photo": null,
+      "last": "2026-12-27",
+      "n": 1,
+      "max": 3,
+      "place": "000-Cottage Yard (Forest Co)",
+      "notable": false,
+      "src": [
+       "eBird"
+      ],
+      "unconfirmed": false
+     },
+     {
+      "sci": "Haemorhous purpureus",
+      "common": "Purple Finch",
+      "photo": null,
+      "last": "2026-12-27",
+      "n": 1,
+      "max": 6,
+      "place": "000-Cottage Yard (Forest Co)",
+      "notable": false,
+      "src": [
+       "eBird"
+      ],
+      "unconfirmed": false
+     },
+     {
+      "sci": "Spinus tristis",
+      "common": "American Goldfinch",
+      "photo": null,
+      "last": "2026-12-27",
+      "n": 1,
+      "max": 2,
+      "place": "000-Cottage Yard (Forest Co)",
+      "notable": false,
+      "src": [
+       "eBird"
+      ],
+      "unconfirmed": false
+     },
+     {
+      "sci": "Spizelloides arborea",
+      "common": "American Tree Sparrow",
+      "photo": null,
+      "last": "2026-12-26",
+      "n": 1,
+      "max": 2,
+      "place": "000-Cottage Yard (Forest Co)",
+      "notable": false,
+      "src": [
+       "eBird"
+      ],
+      "unconfirmed": false
+     },
+     {
+      "sci": "Cardinalis cardinalis",
+      "common": "Northern Cardinal",
+      "photo": null,
+      "last": "2026-12-24",
+      "n": 1,
+      "max": 1,
+      "place": "Chute pond,West shore drive.",
+      "notable": false,
+      "src": [
+       "eBird"
+      ],
+      "unconfirmed": false
+     },
+     {
+      "sci": "Plectrophenax nivalis",
+      "common": "Snow Bunting",
+      "photo": null,
+      "last": "2026-12-23",
+      "n": 1,
+      "max": 12,
+      "place": "Agricultural fields off of hwy 55",
+      "notable": false,
+      "src": [
+       "eBird"
+      ],
+      "unconfirmed": false
+     },
+     {
+      "sci": "Megaceryle alcyon",
+      "common": "Belted Kingfisher",
+      "photo": null,
+      "last": "2026-12-21",
+      "n": 1,
+      "max": 1,
+      "place": "Thunder Mountain Base Camp",
+      "notable": true,
+      "src": [
+       "eBird"
+      ],
+      "unconfirmed": false
+     },
+     {
+      "sci": "Bonasa umbellus",
+      "common": "Ruffed Grouse",
+      "photo": null,
+      "last": "2026-12-15",
+      "n": 1,
+      "max": 2,
+      "place": "McCaslin Mountain SNA",
+      "notable": false,
+      "src": [
+       "eBird"
+      ],
+      "unconfirmed": false
+     }
+    ]
+   },
+   {
+    "id": "mammals",
+    "label": "Mammals",
+    "emoji": "🦌",
+    "window_days": 60,
+    "species": []
+   },
+   {
+    "id": "herps",
+    "label": "Reptiles & amphibians",
+    "emoji": "🐸",
+    "window_days": 90,
+    "species": []
+   },
+   {
+    "id": "fish",
+    "label": "Fish",
+    "emoji": "🐟",
+    "window_days": 90,
+    "species": []
+   },
+   {
+    "id": "bugs",
+    "label": "Insects & spiders",
+    "emoji": "🦋",
+    "window_days": 60,
+    "species": []
+   }
+  ]
+ },
+ "sports": [
+  {
+   "id": "pro",
+   "label": "Minnesota pro teams",
+   "teams": [
+    {
+     "id": "vikings",
+     "label": "Vikings",
+     "emoji": "🏈",
+     "color": "4f2683",
+     "name": "Minnesota Vikings",
+     "last": {
+      "date": "2026-12-27T01:00Z",
+      "state": "post",
+      "detail": "Final",
+      "home": true,
+      "neutral": false,
+      "opp": "Commanders",
+      "opp_abbr": "WSH",
+      "us_score": "10",
+      "opp_score": "17",
+      "winner": false,
+      "broadcast": [
+       "NFL Net"
+      ],
+      "link": "https://www.espn.com/nfl/game/_/gameId/401873147/commanders-vikings"
+     },
+     "next": {
+      "date": "2027-01-03T18:00Z",
+      "state": "pre",
+      "detail": "1/3 - 1:00 PM EST",
+      "home": false,
+      "neutral": false,
+      "opp": "Jets",
+      "opp_abbr": "NYJ",
+      "us_score": null,
+      "opp_score": null,
+      "winner": null,
+      "broadcast": [
+       "CBS"
+      ],
+      "link": "https://www.espn.com/nfl/game/_/gameId/401873163/vikings-jets"
+     },
+     "then": {
+      "date": "2027-01-10T05:00Z",
+      "state": "pre",
+      "detail": "TBD",
+      "home": true,
+      "neutral": false,
+      "opp": "Bears",
+      "opp_abbr": "CHI",
+      "us_score": null,
+      "opp_score": null,
+      "winner": null,
+      "broadcast": [],
+      "link": "https://www.espn.com/nfl/game/_/gameId/401873173/bears-vikings"
+     }
+    },
+    {
+     "id": "twins",
+     "label": "Twins",
+     "emoji": "⚾",
+     "color": "031f40",
+     "name": "Minnesota Twins",
+     "last": null,
+     "next": {
+      "date": "2027-03-25T20:10Z",
+      "state": "pre",
+      "detail": "3/25 - 4:10 PM EDT",
+      "home": false,
+      "neutral": false,
+      "opp": "Royals",
+      "opp_abbr": "KC",
+      "us_score": null,
+      "opp_score": null,
+      "winner": null,
+      "broadcast": [
+       "MLB.TV"
+      ],
+      "link": "https://www.espn.com/mlb/game/_/gameId/401893774/twins-royals"
+     },
+     "then": {
+      "date": "2027-03-27T18:10Z",
+      "state": "pre",
+      "detail": "3/27 - 2:10 PM EDT",
+      "home": false,
+      "neutral": false,
+      "opp": "Royals",
+      "opp_abbr": "KC",
+      "us_score": null,
+      "opp_score": null,
+      "winner": null,
+      "broadcast": [
+       "MLB.TV"
+      ],
+      "link": "https://www.espn.com/mlb/game/_/gameId/401893794/twins-royals"
+     }
+    },
+    {
+     "id": "wolves",
+     "label": "Timberwolves",
+     "emoji": "🏀",
+     "color": "266092",
+     "name": "Minnesota Timberwolves",
+     "last": {
+      "date": "2026-12-29T03:30Z",
+      "state": "post",
+      "detail": "Final",
+      "home": false,
+      "neutral": false,
+      "opp": "Nuggets",
+      "opp_abbr": "DEN",
+      "us_score": "113",
+      "opp_score": "101",
+      "winner": true,
+      "broadcast": [
+       "NBC",
+       "DAZN MIN"
+      ],
+      "link": "https://www.espn.com/nba/game/_/gameId/401910210/timberwolves-nuggets"
+     },
+     "next": {
+      "date": "2026-12-31T21:00Z",
+      "state": "pre",
+      "detail": "12/31 - 4:00 PM EST",
+      "home": true,
+      "neutral": false,
+      "opp": "Nuggets",
+      "opp_abbr": "DEN",
+      "us_score": null,
+      "opp_score": null,
+      "winner": null,
+      "broadcast": [
+       "Prime Video"
+      ],
+      "link": "https://www.espn.com/nba/game/_/gameId/401910230/nuggets-timberwolves"
+     },
+     "then": {
+      "date": "2027-01-03T00:00Z",
+      "state": "pre",
+      "detail": "1/2 - 7:00 PM EST",
+      "home": false,
+      "neutral": false,
+      "opp": "Pacers",
+      "opp_abbr": "IND",
+      "us_score": null,
+      "opp_score": null,
+      "winner": null,
+      "broadcast": [
+       "NBA League Pass",
+       "DAZN IND",
+       "DAZN MIN"
+      ],
+      "link": "https://www.espn.com/nba/game/_/gameId/401910243/timberwolves-pacers"
+     }
+    },
+    {
+     "id": "lynx",
+     "label": "Lynx",
+     "emoji": "🏀",
+     "color": "266092",
+     "name": "Minnesota Lynx",
+     "last": null,
+     "next": {
+      "date": "2027-05-09T00:00Z",
+      "state": "pre",
+      "detail": "5/8 - 8:00 PM EDT",
+      "home": false,
+      "neutral": false,
+      "opp": "Aces",
+      "opp_abbr": "LV",
+      "us_score": null,
+      "opp_score": null,
+      "winner": null,
+      "broadcast": [],
+      "link": "https://www.espn.com/wnba/game/_/gameId/401942638/lynx-aces"
+     },
+     "then": {
+      "date": "2027-05-11T02:00Z",
+      "state": "pre",
+      "detail": "5/10 - 10:00 PM EDT",
+      "home": false,
+      "neutral": false,
+      "opp": "Valkyries",
+      "opp_abbr": "GS",
+      "us_score": null,
+      "opp_score": null,
+      "winner": null,
+      "broadcast": [],
+      "link": "https://www.espn.com/wnba/game/_/gameId/401942643/lynx-valkyries"
+     }
+    },
+    {
+     "id": "wild",
+     "label": "Wild",
+     "emoji": "🏒",
+     "color": "124734",
+     "name": "Minnesota Wild",
+     "last": {
+      "date": "2026-12-28T19:00Z",
+      "state": "post",
+      "detail": "Final/OT",
+      "home": true,
+      "neutral": false,
+      "opp": "Golden Knights",
+      "opp_abbr": "VGK",
+      "us_score": "4",
+      "opp_score": "3",
+      "winner": true,
+      "broadcast": [
+       "ESPN+",
+       "Scripps Sports",
+       "MINNHL"
+      ],
+      "link": "https://www.espn.com/nhl/game/_/gameId/401893012/golden-knights-wild"
+     },
+     "next": {
+      "date": "2027-01-01T23:00Z",
+      "state": "pre",
+      "detail": "1/1 - 6:00 PM EST",
+      "home": false,
+      "neutral": false,
+      "opp": "Penguins",
+      "opp_abbr": "PIT",
+      "us_score": null,
+      "opp_score": null,
+      "winner": null,
+      "broadcast": [
+       "MINNHL",
+       "NHL Net"
+      ],
+      "link": "https://www.espn.com/nhl/game/_/gameId/401893046/wild-penguins"
+     },
+     "then": {
+      "date": "2027-01-03T00:00Z",
+      "state": "pre",
+      "detail": "1/2 - 7:00 PM EST",
+      "home": true,
+      "neutral": false,
+      "opp": "Blues",
+      "opp_abbr": "STL",
+      "us_score": null,
+      "opp_score": null,
+      "winner": null,
+      "broadcast": [
+       "ESPN+",
+       "Blues App",
+       "MINNHL"
+      ],
+      "link": "https://www.espn.com/nhl/game/_/gameId/401893053/blues-wild"
+     }
+    },
+    {
+     "id": "united",
+     "label": "Minnesota United",
+     "emoji": "⚽",
+     "color": "000000",
+     "name": "Minnesota United FC",
+     "last": {
+      "date": "2026-11-08T00:00Z",
+      "state": "post",
+      "detail": "FT",
+      "home": true,
+      "neutral": false,
+      "opp": "San Jose",
+      "opp_abbr": "SJ",
+      "us_score": "3",
+      "opp_score": "1",
+      "winner": true,
+      "broadcast": [
+       "Apple TV"
+      ],
+      "link": "https://www.espn.com/soccer/match/_/gameId/761945/san-jose-earthquakes-minnesota-united-fc"
+     },
+     "next": null,
+     "then": null
+    }
+   ]
+  },
+  {
+   "id": "gophers",
+   "label": "Golden Gophers",
+   "teams": [
+    {
+     "id": "gopher-fb",
+     "label": "Football",
+     "emoji": "🏈",
+     "color": "5e0a2f",
+     "name": "Minnesota Golden Gophers",
+     "last": {
+      "date": "2026-12-27T00:30Z",
+      "state": "post",
+      "detail": "Final",
+      "home": false,
+      "neutral": true,
+      "opp": "UCF",
+      "opp_abbr": "UCF",
+      "us_score": "3",
+      "opp_score": "24",
+      "winner": false,
+      "broadcast": [
+       "ABC",
+       "ERADM"
+      ],
+      "link": "https://www.espn.com/college-football/game/_/gameId/401874422/minnesota-ucf"
+     },
+     "next": null,
+     "then": null
+    },
+    {
+     "id": "gopher-mh",
+     "label": "Men's hockey",
+     "emoji": "🏒",
+     "color": null,
+     "name": "Minnesota Golden Gophers",
+     "last": {
+      "date": "2026-12-13T00:00Z",
+      "state": "post",
+      "detail": "Final",
+      "home": false,
+      "neutral": false,
+      "opp": "Michigan State",
+      "opp_abbr": "MSU",
+      "us_score": "5",
+      "opp_score": "1",
+      "winner": true,
+      "broadcast": [],
+      "link": "https://www.espn.com/mens-college-hockey/video?gameId=401923172"
+     },
+     "next": {
+      "date": "2027-01-02T20:00Z",
+      "state": "pre",
+      "detail": "1/2 - 3:00 PM EST",
+      "home": true,
+      "neutral": false,
+      "opp": "Bemidji State",
+      "opp_abbr": "BST",
+      "us_score": null,
+      "opp_score": null,
+      "winner": null,
+      "broadcast": [
+       "B1G+"
+      ],
+      "link": "https://www.espn.com/mens-college-hockey/video?gameId=401950099"
+     },
+     "then": {
+      "date": "2027-01-09T01:00Z",
+      "state": "pre",
+      "detail": "1/8 - 8:00 PM EST",
+      "home": true,
+      "neutral": false,
+      "opp": "Michigan",
+      "opp_abbr": "MICH",
+      "us_score": null,
+      "opp_score": null,
+      "winner": null,
+      "broadcast": [],
+      "link": "https://www.espn.com/mens-college-hockey/video?gameId=401923173"
+     }
+    },
+    {
+     "id": "gopher-wh",
+     "label": "Women's hockey",
+     "emoji": "🏒",
+     "color": null,
+     "name": "Minnesota Golden Gophers",
+     "last": {
+      "date": "2026-12-12T21:00Z",
+      "state": "post",
+      "detail": "Final",
+      "home": false,
+      "neutral": false,
+      "opp": "Minnesota St",
+      "opp_abbr": "MNST",
+      "us_score": "4",
+      "opp_score": "2",
+      "winner": true,
+      "broadcast": [
+       "B1G+"
+      ],
+      "link": "https://www.espn.com/womens-college-hockey/video?gameId=401903793"
+     },
+     "next": {
+      "date": "2027-01-09T00:00Z",
+      "state": "pre",
+      "detail": "1/8 - 7:00 PM EST",
+      "home": true,
+      "neutral": false,
+      "opp": "Bemidji State",
+      "opp_abbr": "BST",
+      "us_score": null,
+      "opp_score": null,
+      "winner": null,
+      "broadcast": [],
+      "link": "https://www.espn.com/womens-college-hockey/video?gameId=401903840"
+     },
+     "then": {
+      "date": "2027-01-09T20:00Z",
+      "state": "pre",
+      "detail": "1/9 - 3:00 PM EST",
+      "home": true,
+      "neutral": false,
+      "opp": "Bemidji State",
+      "opp_abbr": "BST",
+      "us_score": null,
+      "opp_score": null,
+      "winner": null,
+      "broadcast": [],
+      "link": "https://www.espn.com/womens-college-hockey/video?gameId=401903841"
+     }
+    }
+   ]
+  }
+ ]
+}
