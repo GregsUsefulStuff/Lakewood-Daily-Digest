@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T20:13:27+00:00",
+ "generated": "2026-12-30T23:39:13+00:00",
  "today": "2026-12-30",
  "place": {
   "name": "Lakewood, WI",
@@ -9,7 +9,9 @@
   "tz": "America/Chicago",
   "greeting_name": "Pat"
  },
- "errors": [],
+ "errors": [
+  "weather"
+ ],
  "sun": {
   "today": {
    "date": "2026-12-30",
@@ -23,7 +25,8 @@
    "sunset": "16:21",
    "daylight_s": 31657
   },
-  "delta_s": 41
+  "delta_s": 41,
+  "stale": true
  },
  "weather": {
   "now": {
@@ -288,14 +291,15 @@
     "gust": 29,
     "pop": 53
    }
-  ]
+  ],
+  "stale": true
  },
  "moon": {
   "phase": "Last quarter",
-  "illumination": 50,
-  "age_days": 21.8,
+  "illumination": 48,
+  "age_days": 21.9,
   "waxing": false,
-  "frac": 0.738,
+  "frac": 0.743,
   "rise": "2026-12-31T06:46+00:00",
   "set": "2026-12-31T17:33+00:00",
   "next_new": "2027-01-07T20:24+00:00",
@@ -647,7 +651,8 @@
   ],
   "moon_rating": "Fair",
   "sunrise": "07:33",
-  "sunset": "16:20"
+  "sunset": "16:20",
+  "stale": true
  },
  "season": {
   "month": 12,
