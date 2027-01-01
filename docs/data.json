@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31T23:37:09+00:00",
- "today": "2026-12-31",
+ "generated": "2027-01-01T06:54:39+00:00",
+ "today": "2027-01-01",
  "place": {
   "name": "Lakewood, WI",
   "short": "Lakewood",
@@ -12,166 +12,117 @@
  "errors": [],
  "sun": {
   "today": {
-   "date": "2026-12-31",
-   "sunrise": "07:33",
-   "sunset": "16:21",
-   "daylight_s": 31657
-  },
-  "tomorrow": {
    "date": "2027-01-01",
    "sunrise": "07:33",
    "sunset": "16:21",
    "daylight_s": 31708
   },
-  "delta_s": 46
+  "tomorrow": {
+   "date": "2027-01-02",
+   "sunrise": "07:33",
+   "sunset": "16:22",
+   "daylight_s": 31764
+  },
+  "delta_s": 51
  },
  "weather": {
   "now": {
-   "temp": 28,
-   "feels": 23,
-   "humidity": 93,
+   "temp": 29,
+   "feels": 22,
+   "humidity": 90,
    "code": 3,
-   "wind": 2,
-   "gust": 6,
-   "wind_dir": 317,
-   "cloud": 87,
-   "pressure_hpa": 1017.1,
-   "pressure_inhg": 30.03,
+   "wind": 4,
+   "gust": 10,
+   "wind_dir": 336,
+   "cloud": 100,
+   "pressure_hpa": 1017.8,
+   "pressure_inhg": 30.06,
    "pressure_trend": "steady",
-   "pressure_change_3h_hpa": 0.5
+   "pressure_change_3h_hpa": -0.6
   },
   "next_hours": [
    {
-    "time": "2026-12-31T17:00",
+    "time": "2027-01-01T00:00",
     "temp": 29,
     "pop": 0,
-    "code": 2,
-    "wind": 3
-   },
-   {
-    "time": "2026-12-31T18:00",
-    "temp": 28,
-    "pop": 0,
-    "code": 3,
-    "wind": 2
-   },
-   {
-    "time": "2026-12-31T19:00",
-    "temp": 28,
-    "pop": 0,
-    "code": 3,
-    "wind": 4
-   },
-   {
-    "time": "2026-12-31T20:00",
-    "temp": 28,
-    "pop": 0,
     "code": 3,
     "wind": 3
-   },
-   {
-    "time": "2026-12-31T21:00",
-    "temp": 28,
-    "pop": 0,
-    "code": 3,
-    "wind": 3
-   },
-   {
-    "time": "2026-12-31T22:00",
-    "temp": 28,
-    "pop": 0,
-    "code": 3,
-    "wind": 3
-   },
-   {
-    "time": "2026-12-31T23:00",
-    "temp": 28,
-    "pop": 0,
-    "code": 3,
-    "wind": 3
-   },
-   {
-    "time": "2027-01-01T00:00",
-    "temp": 28,
-    "pop": 0,
-    "code": 3,
-    "wind": 4
    },
    {
     "time": "2027-01-01T01:00",
-    "temp": 28,
+    "temp": 29,
     "pop": 0,
     "code": 3,
     "wind": 4
    },
    {
     "time": "2027-01-01T02:00",
-    "temp": 28,
+    "temp": 29,
     "pop": 0,
     "code": 3,
     "wind": 4
    },
    {
     "time": "2027-01-01T03:00",
-    "temp": 28,
+    "temp": 29,
     "pop": 0,
     "code": 3,
     "wind": 4
    },
    {
     "time": "2027-01-01T04:00",
-    "temp": 26,
-    "pop": 0,
-    "code": 2,
-    "wind": 5
-   },
-   {
-    "time": "2027-01-01T05:00",
-    "temp": 24,
-    "pop": 0,
-    "code": 0,
-    "wind": 5
-   },
-   {
-    "time": "2027-01-01T06:00",
-    "temp": 23,
-    "pop": 0,
-    "code": 0,
-    "wind": 5
-   },
-   {
-    "time": "2027-01-01T07:00",
-    "temp": 22,
-    "pop": 0,
-    "code": 1,
-    "wind": 6
-   },
-   {
-    "time": "2027-01-01T08:00",
-    "temp": 24,
+    "temp": 28,
     "pop": 0,
     "code": 3,
     "wind": 4
    },
    {
-    "time": "2027-01-01T09:00",
-    "temp": 26,
+    "time": "2027-01-01T05:00",
+    "temp": 28,
     "pop": 0,
     "code": 3,
+    "wind": 6
+   },
+   {
+    "time": "2027-01-01T06:00",
+    "temp": 27,
+    "pop": 0,
+    "code": 1,
+    "wind": 6
+   },
+   {
+    "time": "2027-01-01T07:00",
+    "temp": 27,
+    "pop": 0,
+    "code": 0,
+    "wind": 6
+   },
+   {
+    "time": "2027-01-01T08:00",
+    "temp": 26,
+    "pop": 0,
+    "code": 0,
+    "wind": 5
+   },
+   {
+    "time": "2027-01-01T09:00",
+    "temp": 28,
+    "pop": 0,
+    "code": 0,
     "wind": 5
    },
    {
     "time": "2027-01-01T10:00",
     "temp": 29,
     "pop": 0,
-    "code": 2,
+    "code": 1,
     "wind": 8
    },
    {
     "time": "2027-01-01T11:00",
-    "temp": 28,
+    "temp": 29,
     "pop": 0,
-    "code": 3,
+    "code": 1,
     "wind": 7
    },
    {
@@ -183,27 +134,76 @@
    },
    {
     "time": "2027-01-01T13:00",
-    "temp": 29,
+    "temp": 30,
     "pop": 0,
     "code": 3,
-    "wind": 6
+    "wind": 7
    },
    {
     "time": "2027-01-01T14:00",
-    "temp": 29,
+    "temp": 30,
     "pop": 0,
     "code": 3,
     "wind": 7
    },
    {
     "time": "2027-01-01T15:00",
-    "temp": 29,
+    "temp": 30,
     "pop": 0,
     "code": 3,
-    "wind": 7
+    "wind": 6
    },
    {
     "time": "2027-01-01T16:00",
+    "temp": 30,
+    "pop": 0,
+    "code": 3,
+    "wind": 6
+   },
+   {
+    "time": "2027-01-01T17:00",
+    "temp": 28,
+    "pop": 0,
+    "code": 3,
+    "wind": 5
+   },
+   {
+    "time": "2027-01-01T18:00",
+    "temp": 28,
+    "pop": 0,
+    "code": 3,
+    "wind": 5
+   },
+   {
+    "time": "2027-01-01T19:00",
+    "temp": 28,
+    "pop": 0,
+    "code": 3,
+    "wind": 4
+   },
+   {
+    "time": "2027-01-01T20:00",
+    "temp": 28,
+    "pop": 0,
+    "code": 3,
+    "wind": 4
+   },
+   {
+    "time": "2027-01-01T21:00",
+    "temp": 28,
+    "pop": 0,
+    "code": 3,
+    "wind": 4
+   },
+   {
+    "time": "2027-01-01T22:00",
+    "temp": 28,
+    "pop": 0,
+    "code": 3,
+    "wind": 4
+   },
+   {
+    "time": "2027-01-01T23:00",
     "temp": 28,
     "pop": 0,
     "code": 3,
@@ -212,42 +212,31 @@
   ],
   "days": [
    {
-    "date": "2026-12-31",
-    "code": 71,
-    "hi": 29,
-    "lo": 24,
-    "precip": 0.008,
-    "snow": 0.055,
-    "wind": 4,
-    "gust": 13,
-    "pop": 10
-   },
-   {
     "date": "2027-01-01",
     "code": 3,
-    "hi": 29,
-    "lo": 22,
+    "hi": 30,
+    "lo": 26,
     "precip": 0.0,
     "snow": 0.0,
     "wind": 8,
-    "gust": 17,
+    "gust": 20,
     "pop": 0
    },
    {
     "date": "2027-01-02",
-    "code": 45,
-    "hi": 34,
-    "lo": 25,
+    "code": 3,
+    "hi": 32,
+    "lo": 27,
     "precip": 0.0,
     "snow": 0.0,
-    "wind": 8,
-    "gust": 23,
-    "pop": 1
+    "wind": 7,
+    "gust": 24,
+    "pop": 0
    },
    {
     "date": "2027-01-03",
     "code": 3,
-    "hi": 36,
+    "hi": 35,
     "lo": 29,
     "precip": 0.0,
     "snow": 0.0,
@@ -258,44 +247,55 @@
    {
     "date": "2027-01-04",
     "code": 61,
-    "hi": 44,
-    "lo": 32,
-    "precip": 0.157,
+    "hi": 42,
+    "lo": 30,
+    "precip": 0.189,
     "snow": 0.0,
     "wind": 12,
     "gust": 37,
-    "pop": 84
+    "pop": 88
    },
    {
     "date": "2027-01-05",
     "code": 3,
-    "hi": 44,
-    "lo": 34,
+    "hi": 46,
+    "lo": 37,
     "precip": 0.0,
     "snow": 0.0,
-    "wind": 10,
+    "wind": 11,
     "gust": 33,
-    "pop": 54
+    "pop": 55
    },
    {
     "date": "2027-01-06",
-    "code": 51,
+    "code": 3,
     "hi": 46,
-    "lo": 33,
-    "precip": 0.024,
+    "lo": 37,
+    "precip": 0.0,
     "snow": 0.0,
-    "wind": 13,
+    "wind": 12,
     "gust": 36,
-    "pop": 17
+    "pop": 15
+   },
+   {
+    "date": "2027-01-07",
+    "code": 3,
+    "hi": 45,
+    "lo": 38,
+    "precip": 0.0,
+    "snow": 0.0,
+    "wind": 9,
+    "gust": 22,
+    "pop": 6
    }
   ]
  },
  "moon": {
-  "phase": "Last quarter",
-  "illumination": 38,
-  "age_days": 22.9,
+  "phase": "Waning crescent",
+  "illumination": 35,
+  "age_days": 23.3,
   "waxing": false,
-  "frac": 0.777,
+  "frac": 0.787,
   "rise": "2027-01-01T07:56+00:00",
   "set": "2027-01-01T17:54+00:00",
   "next_new": "2027-01-07T20:24+00:00",
@@ -310,39 +310,6 @@
   "ice": "likely",
   "species_now": [],
   "days": [
-   {
-    "date": "2026-12-31",
-    "score": 76,
-    "label": "Great",
-    "factors": [
-     {
-      "name": "Wind",
-      "delta": 10,
-      "text": "Light wind (up to 4 mph)"
-     },
-     {
-      "name": "Precip",
-      "delta": 2,
-      "text": "Just a little precipitation"
-     },
-     {
-      "name": "Light",
-      "delta": 6,
-      "text": "Overcast, so fish feel safer in shallower water"
-     },
-     {
-      "name": "Temp trend",
-      "delta": 3,
-      "text": "Stable temperatures"
-     },
-     {
-      "name": "Pressure",
-      "delta": 5,
-      "text": "Slowly falling pressure (folklore favorite)"
-     }
-    ],
-    "hazard": null
-   },
    {
     "date": "2027-01-01",
     "score": 71,
@@ -378,13 +345,13 @@
    },
    {
     "date": "2027-01-02",
-    "score": 71,
-    "label": "Good",
+    "score": 76,
+    "label": "Great",
     "factors": [
      {
       "name": "Wind",
       "delta": 10,
-      "text": "Light wind (up to 8 mph)"
+      "text": "Light wind (up to 7 mph)"
      },
      {
       "name": "Precip",
@@ -393,8 +360,8 @@
      },
      {
       "name": "Light",
-      "delta": 1,
-      "text": "Partly cloudy"
+      "delta": 6,
+      "text": "Overcast, so fish feel safer in shallower water"
      },
      {
       "name": "Temp trend",
@@ -477,13 +444,13 @@
    },
    {
     "date": "2027-01-05",
-    "score": 69,
-    "label": "Good",
+    "score": 76,
+    "label": "Great",
     "factors": [
      {
       "name": "Wind",
-      "delta": 10,
-      "text": "Light wind (up to 10 mph)"
+      "delta": 4,
+      "text": "Moderate wind (up to 11 mph)"
      },
      {
       "name": "Precip",
@@ -492,8 +459,8 @@
      },
      {
       "name": "Light",
-      "delta": 1,
-      "text": "Partly cloudy"
+      "delta": 6,
+      "text": "Overcast, so fish feel safer in shallower water"
      },
      {
       "name": "Temp trend",
@@ -502,26 +469,59 @@
      },
      {
       "name": "Pressure",
-      "delta": -3,
-      "text": "Pressure climbing fast"
+      "delta": 5,
+      "text": "Slowly falling pressure (folklore favorite)"
      }
     ],
     "hazard": null
    },
    {
     "date": "2027-01-06",
-    "score": 70,
+    "score": 71,
     "label": "Good",
     "factors": [
      {
       "name": "Wind",
       "delta": 4,
-      "text": "Moderate wind (up to 13 mph)"
+      "text": "Moderate wind (up to 12 mph)"
      },
      {
       "name": "Precip",
-      "delta": 2,
-      "text": "Just a little precipitation"
+      "delta": 5,
+      "text": "Dry day"
+     },
+     {
+      "name": "Light",
+      "delta": 6,
+      "text": "Overcast, so fish feel safer in shallower water"
+     },
+     {
+      "name": "Temp trend",
+      "delta": 6,
+      "text": "Warming up"
+     },
+     {
+      "name": "Pressure",
+      "delta": 0,
+      "text": "Pressure dropping fast: a front is arriving"
+     }
+    ],
+    "hazard": null
+   },
+   {
+    "date": "2027-01-07",
+    "score": 79,
+    "label": "Great",
+    "factors": [
+     {
+      "name": "Wind",
+      "delta": 10,
+      "text": "Light wind (up to 9 mph)"
+     },
+     {
+      "name": "Precip",
+      "delta": 5,
+      "text": "Dry day"
      },
      {
       "name": "Light",
@@ -650,17 +650,16 @@
   "sunset": "16:21"
  },
  "season": {
-  "month": 12,
+  "month": 1,
   "watch": [
-   "First ice forms on small lakes, and it is not safe by default",
-   "Winter birds at feeders: chickadees, nuthatches, redpolls some years",
-   "Longest nights of the year around the 21st"
+   "Ice fishing season, if the ice is safe (check it yourself)",
+   "Fresh snow shows tracks: look for deer, fox, otter and snowshoe hare",
+   "Great horned owls start calling on cold, still evenings"
   ],
   "birds": [
-   "Winter feeder birds: chickadees, nuthatches, downy and hairy woodpeckers, blue jays",
-   "Bald eagles hunt on open water and along rivers",
-   "Christmas Bird Count season: local counts run from mid-December to early January",
-   "Watch for pine grosbeaks, redpolls and crossbills in the pines in some winters"
+   "Bald eagles: pairs begin to hang around their nest territories, and some start adding sticks late in the month",
+   "Great horned owls: nesting starts early, so listen for hooting at dusk and before dawn",
+   "Feeder regulars: chickadees, nuthatches, woodpeckers, blue jays. Some years bring redpolls, pine siskins or evening grosbeaks from the north"
   ],
   "links": {
    "spring_map": "https://www.usanpn.org/data/maps/spring",
@@ -677,7 +676,7 @@
     "start": "2026-12-24",
     "end": "2027-01-01",
     "note": "Select farmland-zone counties only, so check the DNR list for your county.",
-    "days_left": 1
+    "days_left": 0
    },
    {
     "name": "Archery and crossbow deer",
@@ -685,7 +684,7 @@
     "start": "2026-09-12",
     "end": "2027-01-03",
     "note": "Statewide. Runs to Jan 31 in a few metro and farmland counties.",
-    "days_left": 3
+    "days_left": 2
    },
    {
     "name": "Fall turkey",
@@ -693,7 +692,7 @@
     "start": "2026-09-12",
     "end": "2027-01-03",
     "note": "Statewide.",
-    "days_left": 3
+    "days_left": 2
    },
    {
     "name": "Ruffed grouse, Zone A",
@@ -701,7 +700,7 @@
     "start": "2026-09-12",
     "end": "2027-01-03",
     "note": "Check the DNR zone map for your spot.",
-    "days_left": 3
+    "days_left": 2
    },
    {
     "name": "Bobcat, period 2",
@@ -709,7 +708,7 @@
     "start": "2026-12-26",
     "end": "2027-01-31",
     "note": "Permit by application only.",
-    "days_left": 31
+    "days_left": 30
    },
    {
     "name": "Coyote trapping",
@@ -717,7 +716,7 @@
     "start": "2026-10-17",
     "end": "2027-02-15",
     "note": "Coyotes can be hunted year-round.",
-    "days_left": 46
+    "days_left": 45
    },
    {
     "name": "Fox, hunting and trapping",
@@ -725,7 +724,7 @@
     "start": "2026-10-17",
     "end": "2027-02-15",
     "note": "",
-    "days_left": 46
+    "days_left": 45
    },
    {
     "name": "Raccoon, hunting and trapping",
@@ -733,7 +732,7 @@
     "start": "2026-10-17",
     "end": "2027-02-15",
     "note": "Nonresidents start Oct 31.",
-    "days_left": 46
+    "days_left": 45
    },
    {
     "name": "Cottontail rabbit, northern zone",
@@ -741,7 +740,7 @@
     "start": "2026-09-12",
     "end": "2027-02-28",
     "note": "",
-    "days_left": 59
+    "days_left": 58
    },
    {
     "name": "Gray and fox squirrel",
@@ -749,7 +748,7 @@
     "start": "2026-09-12",
     "end": "2027-02-28",
     "note": "",
-    "days_left": 59
+    "days_left": 58
    },
    {
     "name": "Crow",
@@ -757,7 +756,7 @@
     "start": "2026-11-21",
     "end": "2027-03-24",
     "note": "",
-    "days_left": 83
+    "days_left": 82
    }
   ],
   "coming": [
@@ -767,7 +766,7 @@
     "start": "2027-04-11",
     "end": "2027-04-12",
     "note": "",
-    "days_until": 101
+    "days_until": 100
    },
    {
     "name": "Spring turkey",
@@ -775,7 +774,7 @@
     "start": "2027-04-15",
     "end": "2027-05-26",
     "note": "Six one-week periods (A to F). Hunters are assigned one by drawing.",
-    "days_until": 105
+    "days_until": 104
    }
   ],
   "safety": [
@@ -797,10 +796,38 @@
     "window_days": 14,
     "species": [
      {
+      "sci": "Zenaida macroura",
+      "common": "Mourning Dove",
+      "photo": null,
+      "last": "2026-12-31",
+      "n": 1,
+      "max": 2,
+      "place": "17113 Bismark Lane, White Lake, Wi 54491",
+      "notable": false,
+      "src": [
+       "eBird"
+      ],
+      "unconfirmed": false
+     },
+     {
+      "sci": "Melanerpes carolinus",
+      "common": "Red-bellied Woodpecker",
+      "photo": null,
+      "last": "2026-12-31",
+      "n": 1,
+      "max": 1,
+      "place": "17113 Bismark Lane, White Lake, Wi 54491",
+      "notable": false,
+      "src": [
+       "eBird"
+      ],
+      "unconfirmed": false
+     },
+     {
       "sci": "Dryobates pubescens",
       "common": "Downy Woodpecker",
       "photo": null,
-      "last": "2026-12-30",
+      "last": "2026-12-31",
       "n": 1,
       "max": 1,
       "place": "17113 Bismark Lane, White Lake, Wi 54491",
@@ -814,7 +841,7 @@
       "sci": "Leuconotopicus villosus",
       "common": "Hairy Woodpecker",
       "photo": null,
-      "last": "2026-12-30",
+      "last": "2026-12-31",
       "n": 1,
       "max": 1,
       "place": "17113 Bismark Lane, White Lake, Wi 54491",
@@ -828,7 +855,7 @@
       "sci": "Poecile atricapillus",
       "common": "Black-capped Chickadee",
       "photo": null,
-      "last": "2026-12-30",
+      "last": "2026-12-31",
       "n": 1,
       "max": 2,
       "place": "17113 Bismark Lane, White Lake, Wi 54491",
@@ -842,9 +869,23 @@
       "sci": "Sitta canadensis",
       "common": "Red-breasted Nuthatch",
       "photo": null,
-      "last": "2026-12-30",
+      "last": "2026-12-31",
       "n": 1,
       "max": 1,
+      "place": "17113 Bismark Lane, White Lake, Wi 54491",
+      "notable": false,
+      "src": [
+       "eBird"
+      ],
+      "unconfirmed": false
+     },
+     {
+      "sci": "Spinus tristis",
+      "common": "American Goldfinch",
+      "photo": null,
+      "last": "2026-12-31",
+      "n": 1,
+      "max": 7,
       "place": "17113 Bismark Lane, White Lake, Wi 54491",
       "notable": false,
       "src": [
@@ -856,9 +897,9 @@
       "sci": "Junco hyemalis",
       "common": "Dark-eyed Junco",
       "photo": null,
-      "last": "2026-12-30",
+      "last": "2026-12-31",
       "n": 1,
-      "max": 4,
+      "max": 10,
       "place": "17113 Bismark Lane, White Lake, Wi 54491",
       "notable": false,
       "src": [
@@ -895,20 +936,6 @@
       "unconfirmed": false
      },
      {
-      "sci": "Spinus tristis",
-      "common": "American Goldfinch",
-      "photo": null,
-      "last": "2026-12-29",
-      "n": 1,
-      "max": 1,
-      "place": "17113 Bismark Lane, White Lake, Wi 54491",
-      "notable": false,
-      "src": [
-       "eBird"
-      ],
-      "unconfirmed": false
-     },
-     {
       "sci": "Haliaeetus leucocephalus",
       "common": "Bald Eagle",
       "photo": null,
@@ -930,20 +957,6 @@
       "n": 1,
       "max": 1,
       "place": "Peshtigo River State Forest, Crivitz US-WI 45.26428, -88.12959",
-      "notable": false,
-      "src": [
-       "eBird"
-      ],
-      "unconfirmed": false
-     },
-     {
-      "sci": "Melanerpes carolinus",
-      "common": "Red-bellied Woodpecker",
-      "photo": null,
-      "last": "2026-12-27",
-      "n": 1,
-      "max": 1,
-      "place": "YMCA Camp U-Nah-Li-Ya",
       "notable": false,
       "src": [
        "eBird"
@@ -1027,20 +1040,6 @@
       "last": "2026-12-27",
       "n": 1,
       "max": 13,
-      "place": "Freedom Corners Pond & Mile St./Range Line Rd. Farm Fields",
-      "notable": false,
-      "src": [
-       "eBird"
-      ],
-      "unconfirmed": false
-     },
-     {
-      "sci": "Zenaida macroura",
-      "common": "Mourning Dove",
-      "photo": null,
-      "last": "2026-12-27",
-      "n": 1,
-      "max": 3,
       "place": "Freedom Corners Pond & Mile St./Range Line Rd. Farm Fields",
       "notable": false,
       "src": [
