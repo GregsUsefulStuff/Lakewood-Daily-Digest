@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T06:54:39+00:00",
+ "generated": "2027-01-01T17:25:06+00:00",
  "today": "2027-01-01",
  "place": {
   "name": "Lakewood, WI",
@@ -28,106 +28,29 @@
  "weather": {
   "now": {
    "temp": 29,
-   "feels": 22,
-   "humidity": 90,
+   "feels": 21,
+   "humidity": 84,
    "code": 3,
-   "wind": 4,
-   "gust": 10,
-   "wind_dir": 336,
+   "wind": 9,
+   "gust": 18,
+   "wind_dir": 10,
    "cloud": 100,
-   "pressure_hpa": 1017.8,
-   "pressure_inhg": 30.06,
-   "pressure_trend": "steady",
-   "pressure_change_3h_hpa": -0.6
+   "pressure_hpa": 1022.1,
+   "pressure_inhg": 30.18,
+   "pressure_trend": "rising",
+   "pressure_change_3h_hpa": 2.0
   },
   "next_hours": [
-   {
-    "time": "2027-01-01T00:00",
-    "temp": 29,
-    "pop": 0,
-    "code": 3,
-    "wind": 3
-   },
-   {
-    "time": "2027-01-01T01:00",
-    "temp": 29,
-    "pop": 0,
-    "code": 3,
-    "wind": 4
-   },
-   {
-    "time": "2027-01-01T02:00",
-    "temp": 29,
-    "pop": 0,
-    "code": 3,
-    "wind": 4
-   },
-   {
-    "time": "2027-01-01T03:00",
-    "temp": 29,
-    "pop": 0,
-    "code": 3,
-    "wind": 4
-   },
-   {
-    "time": "2027-01-01T04:00",
-    "temp": 28,
-    "pop": 0,
-    "code": 3,
-    "wind": 4
-   },
-   {
-    "time": "2027-01-01T05:00",
-    "temp": 28,
-    "pop": 0,
-    "code": 3,
-    "wind": 6
-   },
-   {
-    "time": "2027-01-01T06:00",
-    "temp": 27,
-    "pop": 0,
-    "code": 1,
-    "wind": 6
-   },
-   {
-    "time": "2027-01-01T07:00",
-    "temp": 27,
-    "pop": 0,
-    "code": 0,
-    "wind": 6
-   },
-   {
-    "time": "2027-01-01T08:00",
-    "temp": 26,
-    "pop": 0,
-    "code": 0,
-    "wind": 5
-   },
-   {
-    "time": "2027-01-01T09:00",
-    "temp": 28,
-    "pop": 0,
-    "code": 0,
-    "wind": 5
-   },
-   {
-    "time": "2027-01-01T10:00",
-    "temp": 29,
-    "pop": 0,
-    "code": 1,
-    "wind": 8
-   },
    {
     "time": "2027-01-01T11:00",
     "temp": 29,
     "pop": 0,
-    "code": 1,
-    "wind": 7
+    "code": 3,
+    "wind": 9
    },
    {
     "time": "2027-01-01T12:00",
-    "temp": 29,
+    "temp": 30,
     "pop": 0,
     "code": 3,
     "wind": 7
@@ -137,7 +60,7 @@
     "temp": 30,
     "pop": 0,
     "code": 3,
-    "wind": 7
+    "wind": 8
    },
    {
     "time": "2027-01-01T14:00",
@@ -148,7 +71,7 @@
    },
    {
     "time": "2027-01-01T15:00",
-    "temp": 30,
+    "temp": 31,
     "pop": 0,
     "code": 3,
     "wind": 6
@@ -158,53 +81,130 @@
     "temp": 30,
     "pop": 0,
     "code": 3,
-    "wind": 6
+    "wind": 5
    },
    {
     "time": "2027-01-01T17:00",
-    "temp": 28,
+    "temp": 30,
     "pop": 0,
     "code": 3,
-    "wind": 5
+    "wind": 4
    },
    {
     "time": "2027-01-01T18:00",
-    "temp": 28,
+    "temp": 30,
     "pop": 0,
     "code": 3,
-    "wind": 5
+    "wind": 4
    },
    {
     "time": "2027-01-01T19:00",
     "temp": 28,
     "pop": 0,
-    "code": 3,
+    "code": 1,
     "wind": 4
    },
    {
     "time": "2027-01-01T20:00",
     "temp": 28,
     "pop": 0,
-    "code": 3,
-    "wind": 4
+    "code": 1,
+    "wind": 6
    },
    {
     "time": "2027-01-01T21:00",
-    "temp": 28,
+    "temp": 26,
     "pop": 0,
     "code": 3,
     "wind": 4
    },
    {
     "time": "2027-01-01T22:00",
-    "temp": 28,
+    "temp": 27,
+    "pop": 0,
+    "code": 3,
+    "wind": 5
+   },
+   {
+    "time": "2027-01-01T23:00",
+    "temp": 27,
+    "pop": 0,
+    "code": 3,
+    "wind": 5
+   },
+   {
+    "time": "2027-01-02T00:00",
+    "temp": 27,
+    "pop": 0,
+    "code": 3,
+    "wind": 5
+   },
+   {
+    "time": "2027-01-02T01:00",
+    "temp": 27,
+    "pop": 0,
+    "code": 3,
+    "wind": 3
+   },
+   {
+    "time": "2027-01-02T02:00",
+    "temp": 27,
     "pop": 0,
     "code": 3,
     "wind": 4
    },
    {
-    "time": "2027-01-01T23:00",
+    "time": "2027-01-02T03:00",
+    "temp": 27,
+    "pop": 0,
+    "code": 3,
+    "wind": 4
+   },
+   {
+    "time": "2027-01-02T04:00",
+    "temp": 27,
+    "pop": 0,
+    "code": 3,
+    "wind": 4
+   },
+   {
+    "time": "2027-01-02T05:00",
+    "temp": 27,
+    "pop": 0,
+    "code": 3,
+    "wind": 4
+   },
+   {
+    "time": "2027-01-02T06:00",
+    "temp": 27,
+    "pop": 0,
+    "code": 3,
+    "wind": 2
+   },
+   {
+    "time": "2027-01-02T07:00",
     "temp": 28,
+    "pop": 0,
+    "code": 3,
+    "wind": 3
+   },
+   {
+    "time": "2027-01-02T08:00",
+    "temp": 28,
+    "pop": 0,
+    "code": 45,
+    "wind": 3
+   },
+   {
+    "time": "2027-01-02T09:00",
+    "temp": 28,
+    "pop": 0,
+    "code": 3,
+    "wind": 3
+   },
+   {
+    "time": "2027-01-02T10:00",
+    "temp": 29,
     "pop": 0,
     "code": 3,
     "wind": 5
@@ -214,89 +214,89 @@
    {
     "date": "2027-01-01",
     "code": 3,
-    "hi": 30,
+    "hi": 31,
     "lo": 26,
     "precip": 0.0,
     "snow": 0.0,
-    "wind": 8,
+    "wind": 9,
     "gust": 20,
     "pop": 0
    },
    {
     "date": "2027-01-02",
-    "code": 3,
-    "hi": 32,
+    "code": 45,
+    "hi": 31,
     "lo": 27,
     "precip": 0.0,
     "snow": 0.0,
-    "wind": 7,
-    "gust": 24,
+    "wind": 8,
+    "gust": 21,
     "pop": 0
    },
    {
     "date": "2027-01-03",
-    "code": 3,
-    "hi": 35,
-    "lo": 29,
+    "code": 45,
+    "hi": 36,
+    "lo": 28,
     "precip": 0.0,
     "snow": 0.0,
     "wind": 9,
-    "gust": 31,
+    "gust": 32,
     "pop": 2
    },
    {
     "date": "2027-01-04",
     "code": 61,
-    "hi": 42,
-    "lo": 30,
-    "precip": 0.189,
+    "hi": 41,
+    "lo": 31,
+    "precip": 0.224,
     "snow": 0.0,
-    "wind": 12,
-    "gust": 37,
-    "pop": 88
+    "wind": 9,
+    "gust": 34,
+    "pop": 80
    },
    {
     "date": "2027-01-05",
-    "code": 3,
-    "hi": 46,
-    "lo": 37,
-    "precip": 0.0,
+    "code": 51,
+    "hi": 43,
+    "lo": 36,
+    "precip": 0.02,
     "snow": 0.0,
-    "wind": 11,
-    "gust": 33,
-    "pop": 55
+    "wind": 10,
+    "gust": 30,
+    "pop": 32
    },
    {
     "date": "2027-01-06",
-    "code": 3,
-    "hi": 46,
-    "lo": 37,
-    "precip": 0.0,
+    "code": 51,
+    "hi": 45,
+    "lo": 36,
+    "precip": 0.012,
     "snow": 0.0,
-    "wind": 12,
-    "gust": 36,
-    "pop": 15
+    "wind": 7,
+    "gust": 24,
+    "pop": 18
    },
    {
     "date": "2027-01-07",
     "code": 3,
-    "hi": 45,
-    "lo": 38,
+    "hi": 40,
+    "lo": 33,
     "precip": 0.0,
     "snow": 0.0,
-    "wind": 9,
-    "gust": 22,
-    "pop": 6
+    "wind": 7,
+    "gust": 21,
+    "pop": 8
    }
   ]
  },
  "moon": {
   "phase": "Waning crescent",
-  "illumination": 35,
-  "age_days": 23.3,
+  "illumination": 31,
+  "age_days": 23.7,
   "waxing": false,
-  "frac": 0.787,
-  "rise": "2027-01-01T07:56+00:00",
+  "frac": 0.802,
+  "rise": "2027-01-02T09:05+00:00",
   "set": "2027-01-01T17:54+00:00",
   "next_new": "2027-01-07T20:24+00:00",
   "next_full": "2027-01-22T12:17+00:00",
@@ -318,7 +318,7 @@
      {
       "name": "Wind",
       "delta": 10,
-      "text": "Light wind (up to 8 mph)"
+      "text": "Light wind (up to 9 mph)"
      },
      {
       "name": "Precip",
@@ -345,13 +345,13 @@
    },
    {
     "date": "2027-01-02",
-    "score": 76,
+    "score": 79,
     "label": "Great",
     "factors": [
      {
       "name": "Wind",
       "delta": 10,
-      "text": "Light wind (up to 7 mph)"
+      "text": "Light wind (up to 8 mph)"
      },
      {
       "name": "Precip",
@@ -370,8 +370,8 @@
      },
      {
       "name": "Pressure",
-      "delta": 2,
-      "text": "Steady pressure"
+      "delta": 5,
+      "text": "Slowly falling pressure (folklore favorite)"
      }
     ],
     "hazard": null
@@ -411,13 +411,13 @@
    },
    {
     "date": "2027-01-04",
-    "score": 66,
+    "score": 72,
     "label": "Good",
     "factors": [
      {
       "name": "Wind",
-      "delta": 4,
-      "text": "Moderate wind (up to 12 mph)"
+      "delta": 10,
+      "text": "Light wind (up to 9 mph)"
      },
      {
       "name": "Precip",
@@ -444,18 +444,51 @@
    },
    {
     "date": "2027-01-05",
-    "score": 76,
-    "label": "Great",
+    "score": 70,
+    "label": "Good",
     "factors": [
      {
       "name": "Wind",
       "delta": 4,
-      "text": "Moderate wind (up to 11 mph)"
+      "text": "Moderate wind (up to 10 mph)"
      },
      {
       "name": "Precip",
-      "delta": 5,
-      "text": "Dry day"
+      "delta": 2,
+      "text": "Just a little precipitation"
+     },
+     {
+      "name": "Light",
+      "delta": 6,
+      "text": "Overcast, so fish feel safer in shallower water"
+     },
+     {
+      "name": "Temp trend",
+      "delta": 6,
+      "text": "Warming up"
+     },
+     {
+      "name": "Pressure",
+      "delta": 2,
+      "text": "Steady pressure"
+     }
+    ],
+    "hazard": null
+   },
+   {
+    "date": "2027-01-06",
+    "score": 79,
+    "label": "Great",
+    "factors": [
+     {
+      "name": "Wind",
+      "delta": 10,
+      "text": "Light wind (up to 7 mph)"
+     },
+     {
+      "name": "Precip",
+      "delta": 2,
+      "text": "Just a little precipitation"
      },
      {
       "name": "Light",
@@ -476,47 +509,14 @@
     "hazard": null
    },
    {
-    "date": "2027-01-06",
-    "score": 71,
+    "date": "2027-01-07",
+    "score": 74,
     "label": "Good",
     "factors": [
      {
       "name": "Wind",
-      "delta": 4,
-      "text": "Moderate wind (up to 12 mph)"
-     },
-     {
-      "name": "Precip",
-      "delta": 5,
-      "text": "Dry day"
-     },
-     {
-      "name": "Light",
-      "delta": 6,
-      "text": "Overcast, so fish feel safer in shallower water"
-     },
-     {
-      "name": "Temp trend",
-      "delta": 6,
-      "text": "Warming up"
-     },
-     {
-      "name": "Pressure",
-      "delta": 0,
-      "text": "Pressure dropping fast: a front is arriving"
-     }
-    ],
-    "hazard": null
-   },
-   {
-    "date": "2027-01-07",
-    "score": 79,
-    "label": "Great",
-    "factors": [
-     {
-      "name": "Wind",
       "delta": 10,
-      "text": "Light wind (up to 9 mph)"
+      "text": "Light wind (up to 7 mph)"
      },
      {
       "name": "Precip",
@@ -535,8 +535,8 @@
      },
      {
       "name": "Pressure",
-      "delta": 5,
-      "text": "Slowly falling pressure (folklore favorite)"
+      "delta": 0,
+      "text": "Pressure dropping fast: a front is arriving"
      }
     ],
     "hazard": null
@@ -1436,22 +1436,7 @@
      "emoji": "⚽",
      "color": "000000",
      "name": "Minnesota United FC",
-     "last": {
-      "date": "2026-11-08T00:00Z",
-      "state": "post",
-      "detail": "FT",
-      "home": true,
-      "neutral": false,
-      "opp": "San Jose",
-      "opp_abbr": "SJ",
-      "us_score": "3",
-      "opp_score": "1",
-      "winner": true,
-      "broadcast": [
-       "Apple TV"
-      ],
-      "link": "https://www.espn.com/soccer/match/_/gameId/761945/san-jose-earthquakes-minnesota-united-fc"
-     },
+     "last": null,
      "next": null,
      "then": null
     }
